@@ -1,4 +1,4 @@
 Welcome to the fabric.js wiki!
 
-* [[Demos]]
+* [[Who's using fabric]]
 * [[How to render text]]
