@@ -2,7 +2,7 @@ Text rendering in fabric is done by adding `fabric.Text` objects to canvas. `fab
 
 One important distinction of `fabric.Text` objects is that they render text using certain font. That's why the font .js file — describing how glyphs are to be rendered — should be included in the page before text object is added/rendered on canvas.
 
-Some of the free fonts are included as examples under /test/fonts — (http://github.com/kangax/fabric.js/tree/gh-pages/test/fonts); You can use Cufon builder to create them yourself (from .ttf, .otf, etc.) — http://cufon.shoqolate.com/generate/
+Some of the free fonts are included as [examples under /test/fonts](http://github.com/kangax/fabric.js/tree/gh-pages/test/fonts); You can use [Cufon builder](http://cufon.shoqolate.com/generate/) to create them yourself (from .ttf, .otf, etc.)
 
 Once font file is present, you can add text object to canvas like this:
 
