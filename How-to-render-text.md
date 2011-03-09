@@ -10,4 +10,6 @@ Once font file is present, you can add text object to canvas like this:
 
 Note how "fontfamily" option specifies which font to use to render this text object. In this case it's "Delicious_500" and it has to match what's defined in the font file:
 
+<pre>
   Cufon.registerFont({ "w": 162, "face":{ "font-family": "Delicious_500", "font-weight": 500, ...
+</pre>
