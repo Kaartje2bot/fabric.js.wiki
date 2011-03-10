@@ -10,8 +10,10 @@ The list of events is as follows:
 
 **Examples of using these events**
 
+  
   // Outputting object's coordinates (in console's log) every time object is moved
   fabric.util.observeEvent('object:moved', function(e) {
     var activeObject = e.memo.target;
     console.log(activeObject.get('left'), activeObject.get('top'));
   });
+  
