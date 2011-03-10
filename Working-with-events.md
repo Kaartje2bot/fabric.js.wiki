@@ -1,6 +1,6 @@
-Fabric exposes a number of events to allow for decoupled extensibility. To subscribe to these events, use `fabric.util.observeEvent` method.
+Fabric exposes a number of events to allow for decoupled extensibility. To subscribe to these events, use `fabric.util.observeEvent` method. If you wish to fire an event, use `fabric.util.fireEvent`.
 
-The list of events is as follows:
+The list of currently-existing events is as follows:
 
 * **Object related** — object:scaled, object:modified, object:moved, object:selected
 * **Group related** — group:modified, group:selected, before:group:destroyed, after:group:destroyed
