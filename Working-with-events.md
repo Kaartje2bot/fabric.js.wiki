@@ -2,19 +2,15 @@ Fabric exposes a number of events to allow for decoupled extensibility. To subsc
 
 The list of events is as follows:
 
-**Object related**
+* **Object related**
   object:scaled, object:modified, object:moved, object:selected
-
-**Group related**
+* **Group related**
   group:modified, group:selected, before:group:destroyed, after:group:destroyed
-
-**Selection related**
+* **Selection related**
   selection:cleared
-
-**Path related**
+* **Path related**
   path:created
-
-**General**
+* **General**
   after:render, mouse:up
 
 **Examples of using these events**
