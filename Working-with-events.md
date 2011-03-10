@@ -8,9 +8,11 @@ The list of events is as follows:
 * **Path related** — path:created
 * **General** — after:render, mouse:up
 
-**Examples of using these events**
+**Example**
 
-<pre>// Outputting object's coordinates (in console's log) every time object is moved
+<pre>
+// Outputting object's coordinates (in console's log) every time object is moved
+
 fabric.util.observeEvent('object:moved', function(e) {
   var activeObject = e.memo.target;
   console.log(activeObject.get('left'), activeObject.get('top'));
