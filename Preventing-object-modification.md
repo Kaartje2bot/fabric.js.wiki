@@ -7,10 +7,14 @@ These constraining properties can be combined. For example, `target.lockMovement
 The list of these constraining properties is as follows:
 
 - **lockMovementX**<br>
-Prevents horizontal movement
-- **lockMovementY**
-  Prevents vertical movement
-- **lockScalingX**   Prevents horizontal scaling
-- **lockScalingY**   Prevents vertical scaling
-- **lockUniScaling**   Prevents scaling in either X or Y direction but not in both. In other words, prevents non-proportional scaling of an object
-- **lockRotation**   Prevents rotation
+Prevents horizontal movement<br>
+- **lockMovementY**<br>
+  Prevents vertical movement<br>
+- **lockScalingX**<br>
+Prevents horizontal scaling<br>
+- **lockScalingY**<br>
+Prevents vertical scaling<br>
+- **lockUniScaling**<br>
+Prevents scaling in either X or Y direction but not in both. In other words, prevents non-proportional scaling of an object.<br>
+- **lockRotation**<br>
+Prevents rotation<br>
