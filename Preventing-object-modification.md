@@ -4,6 +4,8 @@ For example, `target.lockRotation = true` — where `target` is a reference to a
 
 These constraining properties can be combined. For example, `target.lockMovementX = target.lockMovementY = true` will prevent object from being moved in any direction. However, it would still be possible to rotate or scale it (as long as other constraining properties are not in a play).
 
+Changing value back to `false` at any time, will remove corresponding constrain.
+
 The list of these constraining properties is as follows:
 
 - **lockMovementX**<br>
