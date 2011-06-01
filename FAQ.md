@@ -13,7 +13,12 @@ Using `fabric.Object#set` method.
 
     rect.set('width', 100).set('height', 50);
     // or
-    rect.set({ width: 100, height: 50 })
+    rect.set({ width: 100, height: 50 });
 
 ## How can I change background color of canvas area?
-Using "backgroundColor" property of `fabric.Element` instance. E.g.: `canvas.backgroundColor = 'red'` or `canvas.backgroundColor = rgba(0, 255, 0, 0.5)`
+
+Using "backgroundColor" property of `fabric.Element` instance.
+
+    canvas.backgroundColor = 'red';
+    // or
+    canvas.backgroundColor = rgba(0, 255, 0, 0.5);
