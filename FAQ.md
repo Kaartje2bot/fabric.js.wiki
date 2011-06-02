@@ -25,3 +25,17 @@ Using "backgroundColor" property of `fabric.Element` instance.
     canvas.backgroundColor = 'red';
     // or
     canvas.backgroundColor = rgba(0, 255, 0, 0.5);
+
+## How can I clip canvas area?
+
+Using "clipTo" property of `fabric.Element` instance:
+
+    canvas.clipTo = function(ctx) {
+      ctx.arc(0, 0, 60, 0, Math.PI*2, true);
+    };
+    // or passing to fabric.Element options
+    new fabric.Element('myCanvas', {
+      clipTo: function(ctx) {
+        ctx.arc(0, 0, 60, 0, Math.PI*2, true);
+      }
+    });
