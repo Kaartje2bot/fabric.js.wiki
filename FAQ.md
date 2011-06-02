@@ -39,3 +39,9 @@ Using "clipTo" property of `fabric.Element` instance:
         ctx.arc(0, 0, 60, 0, Math.PI*2, true);
       }
     });
+
+## How can I remove all objects from canvas?
+
+Using "shortcut" method `clear()` of `fabric.Element` instance:
+
+    canvas.clear(); // removes all objects and redraws a canvas area
