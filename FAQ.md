@@ -49,3 +49,7 @@ You can remove all objects on canvas using "shortcut" method `clear()` of `fabri
 You can remove individual objects using `remove()` method of `fabric.Element` instance. Note that `remove` accepts a reference to an object in question.
 
     canvas.remove(myRect);
+
+## My text is not displayed. What could be the problem?
+
+It's likely that font file was not included. See wiki article on [how to render text].(https://github.com/kangax/fabric.js/wiki/How-to-render-text)
