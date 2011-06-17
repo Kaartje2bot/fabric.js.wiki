@@ -19,13 +19,11 @@
     // in this example, object is set to red color on hover over and green color on hover out
 
     fabric.util.observeEvent('object:over', function(e) {
-      console.log('over');
       e.memo.target.setFill('red');
       canvas.renderAll();
     });
 
     fabric.util.observeEvent('object:out', function(e) {
-      console.log('out');
       e.memo.target.setFill('green');
       canvas.renderAll();
     });
