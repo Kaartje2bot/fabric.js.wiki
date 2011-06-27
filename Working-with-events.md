@@ -4,33 +4,33 @@ Note that events are always scoped per canvas instance, so they don't conflict w
 
 The list of currently-existing events is as follows:
 
-* **Object related**
+**Object related**
 
 - object:moved — fired continuously during object movement
 - object:scaled — fired after object is scaled
 - object:modified — fired after object is modified (moved, scaled, rotated)
 - object:selected — fired when object is selected
 
-* **Group related**
+**Group related**
 
-group:modified — fired after group is modified (moved, scaled, rotated)
-group:selected — fired after group is selected
-before:group:destroyed — fired before group is destroyed
-after:group:destroyed — fired after group is destroyed
+- group:modified — fired after group is modified (moved, scaled, rotated)
+- group:selected — fired after group is selected
+- before:group:destroyed — fired before group is destroyed
+- after:group:destroyed — fired after group is destroyed
 
-* **Selection related**
+**Selection related**
 
-selection:cleared — fired after selection is cleared
+- selection:cleared — fired after selection is cleared
 
-* **Path related**
+**Path related**
 
-path:created — fired when (free-drawn) path is created
+- path:created — fired when (free-drawn) path is created
 
-* **General**
+**General**
 
-after:render — fired continuously after each frame is rendered
-mouse:up — fired when mouseup event occurred on canvas
-mouse:down — fired when mousedown event occurred on canvas
+- after:render — fired continuously after each frame is rendered
+- mouse:up — fired when mouseup event occurred on canvas
+- mouse:down — fired when mousedown event occurred on canvas
 
 **Example**
 
