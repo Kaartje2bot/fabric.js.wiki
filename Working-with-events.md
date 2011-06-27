@@ -6,10 +6,10 @@ The list of currently-existing events is as follows:
 
 * **Object related**
 
-object:moved — fired continuously during object movement
-object:scaled — fired after object is scaled
-object:modified — fired after object is modified (moved, scaled, rotated)
-object:selected — fired when object is selected
+- object:moved — fired continuously during object movement
+- object:scaled — fired after object is scaled
+- object:modified — fired after object is modified (moved, scaled, rotated)
+- object:selected — fired when object is selected
 
 * **Group related**
 
