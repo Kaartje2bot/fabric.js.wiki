@@ -53,3 +53,9 @@ You can remove individual objects using `remove()` method of `fabric.Element` in
 ## My text is not displayed. What could be the problem?
 
 It's likely that font file was not included. See wiki article on [how to render text](https://github.com/kangax/fabric.js/wiki/How-to-render-text).
+
+## How do I disable global canvas selection?
+
+By changing canvas `selection` property:
+
+    canvas.selection = false;
