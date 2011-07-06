@@ -6,21 +6,15 @@ The list of currently-existing events is as follows:
 
 **Object related**
 
-- object:moved — fired continuously during object movement
-- object:scaled — fired after object is scaled
+- object:moving — fired continuously during object movement
 - object:modified — fired after object is modified (moved, scaled, rotated)
 - object:selected — fired when object is selected
 
-**Group related**
-
-- group:modified — fired after group is modified (moved, scaled, rotated)
-- group:selected — fired after group is selected
-- before:group:destroyed — fired before group is destroyed
-- after:group:destroyed — fired after group is destroyed
-
 **Selection related**
 
-- selection:cleared — fired after selection is cleared
+- selection:created — fired after selection is created (after active group is created)
+- before:selection:cleared — fired before selection is cleared (before active group is destroyed)
+- selection:cleared — fired after selection is cleared (after active group is destroyed)
 
 **Path related**
 
@@ -29,6 +23,9 @@ The list of currently-existing events is as follows:
 **General**
 
 - after:render — fired continuously after each frame is rendered
+
+**Mouse**
+
 - mouse:up — fired when mouseup event occurred on canvas
 - mouse:down — fired when mousedown event occurred on canvas
 
