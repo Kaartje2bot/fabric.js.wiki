@@ -1,4 +1,4 @@
-See this [Event inspector demo](http://kangax.github.com/fabric.js/demos/events/index.html).
+See [event inspector demo](http://kangax.github.com/fabric.js/demos/events/index.html).
 
 Fabric exposes a number of events to allow for extensibility and decoupled functionality. To subscribe to events of particular canvas instance, use its `observe` method. If you wish to fire an event on a canvas, use its `fire` method. 
 
