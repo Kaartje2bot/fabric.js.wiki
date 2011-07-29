@@ -14,5 +14,6 @@
 
 - Animation
 - Events
+- Object groups
 - Serialization
 - Preventing object modification
