@@ -1,6 +1,7 @@
 - Objects
   - Creating objects
   - Modifying objects
+  - Chaining
 
 - Canvas
   - Creating canvas
@@ -9,6 +10,7 @@
   - Changing objects z-index
   - Changing canvas background
   - Clipping canvas
+  - Chaining
 
 - Animation
 - Events
