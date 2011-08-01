@@ -11,6 +11,7 @@
   - Changing canvas background
   - Clipping canvas
   - Chaining
+  - Recalculating offset
 
 - Animation
 - Events
