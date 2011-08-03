@@ -1,3 +1,5 @@
+- How to set up fabric.js
+
 - Objects
   - Creating objects
   - Modifying objects
