@@ -1,4 +1,4 @@
-- How to set up fabric.js
+- [How to set up fabric.js](https://github.com/kangax/fabric.js/wiki/Setting-up-fabric.js)
 
 - Objects
   - Creating objects
