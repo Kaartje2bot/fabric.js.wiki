@@ -72,6 +72,16 @@ Notice how we created rectangle with width of 100, then changed it to 200. You c
     var circle = new fabric.Circle({ radius: 20 });
     circle.set('radius', 30); // radius is now changed from 20 to 30
 
+When you need to change multiple properties at the same time, you can pass an object to `set` method, instead of calling it again and again:
+
+    var circle = new fabric.Circle({ radius: 20, fill: 'red' });
+    circle.set({
+      fill:     'green',  // change fill color to green
+      opacity:  0.5,      // make it half transparent
+      left:     100,      // position it at 100 pixels from the left edge
+      top:      100       // ... and 100 pixels from the top edge
+    });
+
 ## Chaining object methods
 
 For convenience, most of the object methods can be chained. For example, let's say we want to change both — opacity and coordinates of a circle object. One way to do this would be like so:
@@ -80,6 +90,17 @@ For convenience, most of the object methods can be chained. For example, let's s
     myCircle.setTop(200);
     myCircle.setOpacity(0.25);
 
-However, we can always take advantage of chaining. We'll reduce the size of this snippet and avoid repeated reference to `myCircle`:
+Another way — as we've seen in the previous section — is to pass an object to `set` method:
 
-    myCircle.setLeft(100).setTop(200).setOpacity(0.25);
+    myCircle.set({ 
+      left: 100, 
+      top: 200, 
+      opacity: 0.25 
+    });
+
+Finally, we can always take advantage of method chaining:
+
+    myCircle
+      .setLeft(100)
+      .setTop(200)
+      .setOpacity(0.25);
