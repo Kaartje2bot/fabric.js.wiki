@@ -8,7 +8,7 @@
   - [Chaining methods](#chaining_methods)
 
 - Canvas
-  - Creating canvas
+  - [Creating canvas](#creating_canvas)
   - Adding objects
   - Removing objects
   - Changing objects z-index
@@ -23,6 +23,8 @@
 - Text
 - Serialization
 - Preventing object modification
+
+# Objects
 
 ## Creating objects
 
@@ -104,3 +106,13 @@ Finally, we can always take advantage of method chaining:
       .setLeft(100)
       .setTop(200)
       .setOpacity(0.25);
+
+# Canvas
+
+## Creating canvas
+
+Everything in fabric is rendered in context of a certain canvas. Each canvas instance corresponds to one canvas element. Initializing canvas is as simple as creating objects. The only thing that has to be passed to `fabric.Canvas` constructor is id of a canvas element that exists in a document.
+
+    <canvas id="my-canvas"></canvas>
+    ...
+    var myCanvas = new fabric.Canvas('my-canvas');
