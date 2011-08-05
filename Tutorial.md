@@ -1,7 +1,5 @@
-- [How to set up fabric.js](https://github.com/kangax/fabric.js/wiki/Setting-up-fabric.js)
-
 - Objects
-  - [Creating objects](https://github.com/kangax/fabric.js/wiki/Creating-Objects)
+  - [Creating objects](#creating_objects)
   - [Modifying objects](#modifying_objects)
   - [Chaining methods](#chaining_methods)
 
