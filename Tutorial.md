@@ -1,5 +1,3 @@
-h2(#foo)
-
 - [How to set up fabric.js](https://github.com/kangax/fabric.js/wiki/Setting-up-fabric.js)
 
 - Objects
@@ -125,3 +123,27 @@ Similar to object initialization, `fabric.Canvas` constructor can accept options
       backgroundColor: 'black',
       selection: false
     });
+
+## Adding objects
+
+Once we created a canvas, it's time to finally draw something on it. You already know how to create an object, and how to create a canvas. The only missing link is **adding created object onto canvas**. Let's see how this is done:
+
+    var myRect = new fabric.Rect({ width: 100, height: 50, fill: 'red' });
+    var canvas = new fabric.Canvas('my-canvas');
+
+    canvas.add(myRect);
+    canvas.renderAll();
+
+What's going on here? Well, let's see. First we create a rectangle object — `myRect`. Then we initialize canvas — `myCanvas`. Then we add rectangle to this newly initialized canvas, and finally call `renderAll` method.
+
+What's the purpose of `renderAll` method?
+
+You see, while `canvas.add` does add object to canvas, it does it quietly, without rendering anything on the screen. The object is considered part of canvas, it can be modified, or even removed. But it doesn't render until we call canvas' `renderAll` method. 
+
+This means that we can add few objects to canvas, and then render everything in one go:
+
+    canvas.add(new fabric.Rect({ width: 10, height: 10, fill: 'red' }));
+    canvas.add(new fabric.Circle({ radius: 20, fill: 'blue' }));
+    canvas.add(new fabric.Rectangle({ width: 20, height: 20, fill: 'green' }));
+
+    canvas.renderAll(); // only at this point all objects are rendered on canvas
