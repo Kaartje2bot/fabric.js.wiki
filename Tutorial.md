@@ -9,7 +9,7 @@
   - [Creating canvas](#creating_canvas)
   - [Adding objects](#adding_objects)
   - [Removing objects](#removing_objects)
-  - Changing objects z-index
+  - [Changing objects z-index](#objects_zindex)
   - Changing canvas background
   - Clipping canvas
   - Chaining
@@ -181,3 +181,7 @@ Notice that `remove` accepts a reference to an object to be removed. But don't w
 .. or using a convenient `item` shortcut:
 
     canvas.remove(canvas.item(0));
+
+Very simple, isn't it?
+
+## Changing objects' z-index
