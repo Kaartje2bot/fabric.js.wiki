@@ -119,10 +119,9 @@ Everything in fabric is rendered in context of a certain canvas. Each canvas ins
     ...
     var myCanvas = new fabric.Canvas('my-canvas');
 
-Similar to object initialization, `fabric.Canvas` constructor can accept options object as a second argument. For example, we can specify background or :
+Similar to object initialization, `fabric.Canvas` constructor can accept options object as a second argument. For example, we can specify canvas background to be black, and turn off ability to select objects ("selection" option):
 
     var myCanvas = new fabric.Canvas('my-canvas', {
       backgroundColor: 'black',
-      selection: false,
-      HOVER_CURSOR: 'default'
+      selection: false
     });
