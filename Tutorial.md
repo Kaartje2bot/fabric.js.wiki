@@ -8,7 +8,7 @@
 - Canvas
   - [Creating canvas](#creating_canvas)
   - [Adding objects](#adding_objects)
-  - Removing objects
+  - [Removing objects](#removing_objects)
   - Changing objects z-index
   - Changing canvas background
   - Clipping canvas
@@ -144,6 +144,40 @@ This means that we can add few objects to canvas, and then render everything in 
 
     canvas.add(new fabric.Rect({ width: 10, height: 10, fill: 'red' }));
     canvas.add(new fabric.Circle({ radius: 20, fill: 'blue' }));
-    canvas.add(new fabric.Rectangle({ width: 20, height: 20, fill: 'green' }));
+    canvas.add(new fabric.Triangle({ width: 20, height: 20, fill: 'green' }));
 
     canvas.renderAll(); // only at this point all objects are rendered on canvas
+
+Just like with other methods in fabric, `add` tries to be as helpful as possible. If you wish to add few objects to canvas at the same time, you can simple pass them all to `add` as separate arguments:
+
+    var rect = new fabric.Rect({ width: 10, height: 10, fill: 'red' });
+    var circle = new fabric.Circle({ radius: 20, fill: 'blue' });
+    var triangle = new fabric.Rectangle({ width: 20, height: 20, fill: 'green' });
+
+    canvas.add(rect, circle, triangle);
+    canvas.renderAll();
+
+We can now use canvas' `getObjects` method to see what exactly is contained within canvas:
+
+   canvas.getObjects(); // [ rect, circle, triangle ]
+
+As you can see, `getObjects` returns an array of objects that exist on canvas. `getObjects` will return any object that's part of canvas, even if that object is not rendered. `getObjects` doesn't care if `renderAll` wasn't yet called on canvas, or if object was made transparent.
+
+## Removing objects
+
+So we now know how to add objects to canvas. But what if an object is of no longer use to us? How to remove it? As surprising as it sounds, this is done via canvas' `remove` method:
+
+    var rect = new fabric.Rect({ width: 100, height: 50 });
+    canvas.add(rect);
+    canvas.getObjects(); // [ rect ]
+    
+    canvas.remove(rect);
+    canvas.getObjects(); // [ ]
+
+Notice that `remove` accepts a reference to an object to be removed. But don't worry if reference to object is somehow lost. Using that same `getObjects`, we can retrieve any object from canvas. For example, here's how we would remove first object:
+
+    canvas.remove(canvas.getObjects()[0]);
+
+.. or using a convenient `item` shortcut:
+
+    canvas.remove(canvas.item(0));
