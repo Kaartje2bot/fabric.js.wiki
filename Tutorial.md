@@ -24,7 +24,7 @@
 
 # Objects
 
-##<span name="creating_objects">Creating objects</span>
+##Creating objects
 
 You can create all kinds of shapes with fabric — simple ones like circle, rectangle, triangle, as well as complex ones like paths and path groups. Creating objects is very simple. Let's take a look at how to create a rectangle:
 
