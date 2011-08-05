@@ -10,10 +10,10 @@
   - [Adding objects](#adding_objects)
   - [Removing objects](#removing_objects)
   - [Changing objects z-index](#objects_zindex)
-  - Changing canvas background
-  - Clipping canvas
-  - Chaining
-  - Recalculating offset
+  - [Canvas background](#canvas_background)
+  - [Clipping canvas](#clipping_canvas)
+  - [Chaining](#chaining)
+  - [Recalculating offset](#recalculating_offset)
 
 - Animation
 - Events
@@ -185,3 +185,28 @@ Notice that `remove` accepts a reference to an object to be removed. But don't w
 Very simple, isn't it?
 
 ## Changing objects' z-index
+
+## Canvas background
+
+By default canvas background is always white. But we can change it at any moment — either during canvas initialization (by passing `backgroundColor` property via options object) or by setting canvas' "backgroundColor" property directly, even after initialization:
+
+    var myCanvas = new fabric.Canvas('my-canvas', {
+      backgroundColor: 'black'
+    });
+    myCanvas.backgroundColor = 'blue';
+
+## Clipping canvas
+
+## Chaining
+
+Similarly to objects' methods like `set`, most of canvas' methods can be chained as well. A very simple example would be using `add` many times in a chained fashion:
+
+    canvas.add(rect).add(circle).add(triangle);
+
+Here's a more interesting example:
+
+    canvas.clear().add(rect).centerObjectH(rect).centerObjectV(rect).renderAll();
+
+What's going on here? First canvas is cleared (`clear()`), then we add a rectangle to it (`add(rect)`), then we center that rectangle horizontally (`centerObjectH(rect)`), then we center it vertically (`centerObjectV(rect)`), and finally render all the changes (`renderAll()`).
+
+## Recalculating offset
