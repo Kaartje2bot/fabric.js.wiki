@@ -1,7 +1,7 @@
 - Objects
-  - [Creating objects](#creating_objects)
-  - [Modifying objects](#modifying_objects)
-  - [Chaining methods](#chaining_methods)
+  - [Creating objects]
+  - [Modifying objects]
+  - [Chaining methods]
 
 - Canvas
   - [Creating canvas](#creating_canvas)
