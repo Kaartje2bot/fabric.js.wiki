@@ -19,8 +19,10 @@
 
 - Animation
 - Events
+- Working with color
 - Object groups
 - Text
+- Free drawing
 - Serialization
 - Preventing object modification
 
@@ -116,3 +118,11 @@ Everything in fabric is rendered in context of a certain canvas. Each canvas ins
     <canvas id="my-canvas"></canvas>
     ...
     var myCanvas = new fabric.Canvas('my-canvas');
+
+Similar to object initialization, `fabric.Canvas` constructor can accept options object as a second argument. For example, we can specify background or :
+
+    var myCanvas = new fabric.Canvas('my-canvas', {
+      backgroundColor: 'black',
+      selection: false,
+      HOVER_CURSOR: 'default'
+    });
