@@ -1,6 +1,6 @@
+h2(#foo)
+
 - [How to set up fabric.js](https://github.com/kangax/fabric.js/wiki/Setting-up-fabric.js)
-
-
 
 - Objects
   - [Creating objects](#creating_objects)
@@ -9,7 +9,7 @@
 
 - Canvas
   - [Creating canvas](#creating_canvas)
-  - Adding objects
+  - [Adding objects](#adding_objects)
   - Removing objects
   - Changing objects z-index
   - Changing canvas background
