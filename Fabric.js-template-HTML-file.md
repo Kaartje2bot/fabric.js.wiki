@@ -5,8 +5,13 @@
         <script src="https://raw.github.com/kangax/fabric.js/gh-pages/dist/all.js"></script>
       </head>
       <body>
+        <canvas id="c" width="300" height="300" style="border:1px solid #ccc"></canvas>
         <script>
-      
+          (function() {
+        
+            var canvas = new fabric.Canvas('c');
+        
+          })();
         </script>
       </body>
     </html>
