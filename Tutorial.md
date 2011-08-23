@@ -24,6 +24,20 @@
 - Serialization
 - Preventing object modification
 
+# Installing
+
+AW: need some advice here on how to install the script. I found out after looking at a demo and cutting and pasting the linked to file. Downloaded and unzipped the whole file weighs 80mb+ - ouch, surely a record
+
+The Canvas API requires that you add your Canvas tags first:
+
+##Declaratively
+
+<canvas id="canvas_1" width="400" height="400" />
+
+If you don't specify the width and height then the will set the measurements for you
+
+##Programmatically
+
 # Objects
 
 ##Creating objects
