@@ -32,7 +32,7 @@ The Canvas API requires that you add your Canvas tags first:
 
 ##Declaratively
 
-    <canvas id="canvas_1" width="400" height="400" />
+    <canvas id="my-canvas" width="400" height="400" />
 
 If you don't specify the width and height then the browser will set the measurements for you
 
@@ -43,7 +43,7 @@ If you don't specify the width and height then the browser will set the measurem
     canvas_1 = document.createElement("canvas");
     canvas_1.width = "400";
     canvas_1.height = "400";
-    canvas_1.id = "canvas_1";
+    canvas_1.id = "my-canvas";
     document.getElementsByTagName('body')[0].appendChild(canvas_1);
 
 ## Creating canvas
