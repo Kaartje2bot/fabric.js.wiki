@@ -6,14 +6,14 @@
   - Chaining methods
 
 - Canvas
-  - [Creating canvas](#creating_canvas)
-  - [Adding objects](#adding_objects)
-  - [Removing objects](#removing_objects)
-  - [Changing objects z-index](#objects_zindex)
-  - [Canvas background](#canvas_background)
-  - [Clipping canvas](#clipping_canvas)
-  - [Chaining](#chaining)
-  - [Recalculating offset](#recalculating_offset)
+  - Creating canvas
+  - Adding objects
+  - Removing objects
+  - Changing objects z-index
+  - Canvas background
+  - Clipping canvas
+  - Chaining
+  - Recalculating offset
 
 - Animation
 - Events
@@ -34,7 +34,7 @@ The Canvas API requires that you add your Canvas tags first:
 
     <canvas id="canvas_1" width="400" height="400" />
 
-If you don't specify the width and height then the will set the measurements for you
+If you don't specify the width and height then the browser will set the measurements for you
 
 ##Programmatically
 
