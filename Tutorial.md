@@ -38,6 +38,14 @@ If you don't specify the width and height then the will set the measurements for
 
 ##Programmatically
 
+    var canvas_1;
+
+    canvas_1 = document.createElement("canvas");
+    canvas_1.width = "400";
+    canvas_1.height = "400";
+    canvas_1.id = "canvas_1";
+    document.getElementsByTagName('body')[0].appendChild(canvas_1);
+
 # Objects
 
 ##Creating objects
