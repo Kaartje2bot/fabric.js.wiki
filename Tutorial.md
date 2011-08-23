@@ -32,7 +32,7 @@ The Canvas API requires that you add your Canvas tags first:
 
 ##Declaratively
 
-<canvas id="canvas_1" width="400" height="400" />
+    <canvas id="canvas_1" width="400" height="400" />
 
 If you don't specify the width and height then the will set the measurements for you
 
