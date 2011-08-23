@@ -1,4 +1,5 @@
 - Installing and setting up
+  - Creating canvas
 
 - Objects
   - Creating objects
@@ -6,7 +7,6 @@
   - Chaining methods
 
 - Canvas
-  - Creating canvas
   - Adding objects
   - Removing objects
   - Changing objects z-index
@@ -45,6 +45,22 @@ If you don't specify the width and height then the browser will set the measurem
     canvas_1.height = "400";
     canvas_1.id = "canvas_1";
     document.getElementsByTagName('body')[0].appendChild(canvas_1);
+
+## Creating canvas
+
+Everything in fabric is rendered in context of a certain canvas. Each canvas instance corresponds to one canvas element. Initializing canvas is as simple as creating objects. The only thing that has to be passed to `fabric.Canvas` constructor is id of a canvas element that exists in a document.
+
+    <canvas id="my-canvas"></canvas>
+    ...
+    var myCanvas = new fabric.Canvas('my-canvas');
+
+Similar to object initialization, `fabric.Canvas` constructor can accept options object as a second argument. For example, we can specify canvas background to be black, and turn off ability to select objects ("selection" option):
+
+    var myCanvas = new fabric.Canvas('my-canvas', {
+      backgroundColor: 'black',
+      selection: false
+    });
+
 
 # Objects
 
@@ -137,24 +153,9 @@ Finally, we can always take advantage of method chaining:
 
 # Canvas
 
-## Creating canvas
-
-Everything in fabric is rendered in context of a certain canvas. Each canvas instance corresponds to one canvas element. Initializing canvas is as simple as creating objects. The only thing that has to be passed to `fabric.Canvas` constructor is id of a canvas element that exists in a document.
-
-    <canvas id="my-canvas"></canvas>
-    ...
-    var myCanvas = new fabric.Canvas('my-canvas');
-
-Similar to object initialization, `fabric.Canvas` constructor can accept options object as a second argument. For example, we can specify canvas background to be black, and turn off ability to select objects ("selection" option):
-
-    var myCanvas = new fabric.Canvas('my-canvas', {
-      backgroundColor: 'black',
-      selection: false
-    });
-
 ## Adding objects
 
-Once we created a canvas, it's time to finally draw something on it. You already know how to create an object, and how to create a canvas. The only missing link is **adding created object onto canvas**. Let's see how this is done:
+After you have created a canvas it's time to finally draw something on it. You already know how to create an object, and how to create a canvas. The only missing link is **adding created object onto canvas**. Let's see how this is done:
 
     var myRect = new fabric.Rect({ width: 100, height: 50, fill: 'red' });
     var canvas = new fabric.Canvas('my-canvas');
