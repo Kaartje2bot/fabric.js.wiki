@@ -58,6 +58,10 @@ And what about circle?
 
     var myCircle = new fabric.Circle({ radius: 50 });
 
+And what about a triangle?
+
+    var myTriangle = new fabric.Triangle({ width: 100, height: 100 });
+
 It's important to understand that when object is created in such way, it doesn't yet render on canvas. It only exists in memory. In order to render it on canvas, you need to **add** it to that particular canvas, using canvas' `add` method:
 
     myCanvas.add(myCircle);
