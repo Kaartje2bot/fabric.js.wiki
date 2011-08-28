@@ -1,11 +1,14 @@
 * "Installing and setting up":#wiki-installing
 ** "Creating canvas":#wiki-creating-canvas
 * "Objects":#wiki-objects
+** "Creating objects":#wiki-creating-objects
+** "Modifying objects":#wiki-modifying-objects
+** "Chaining methods":#wiki-chaining-methods
 
 h2(#installing). Installing and setting up
-
-foobarbaz
+h3(#creating-canvas). Creating canvas
 
 h2(#objects). Objects
-
-foobarbaz
+h3(#creating-objects). Creating objects
+h3(#modifying-objects). Modifying objects
+h3(#chaining-methods). Chaining methods
