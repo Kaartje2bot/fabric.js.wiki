@@ -8,7 +8,7 @@ Once font file is present, you can add text object to canvas like this:
 
 <pre>
   canvas.add(new fabric.Text('foo', { 
-    fontfamily: 'Delicious_500', 
+    fontFamily: 'Delicious_500', 
     left: 100, 
     top: 100 
   }));
