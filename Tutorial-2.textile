@@ -12,7 +12,14 @@
 ** "Clipping canvas":#wiki-
 ** "Chaining":#wiki-
 ** "Recalculating offset":#wiki-
-
+* "Animation":#wiki-
+* "Events":#wiki-
+* "Working with color":#wiki-
+* "Object groups":#wiki-
+* "Text":#wiki-
+* "Free drawing":#wiki-
+* "Serialization":#wiki-
+* "Preventing object modification":#wiki-
 
 h2(#installing). Installing and setting up
 
