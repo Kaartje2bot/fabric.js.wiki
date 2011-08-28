@@ -48,7 +48,7 @@ canvas_1.id = "my-canvas";
 document.getElementsByTagName('body')[0].appendChild(canvas_1);
 </pre>
 
-h3. Creating canvas
+h3(#creating-canvas). Creating canvas
 
 Everything in fabric is rendered in context of a certain canvas. Each canvas instance corresponds to one canvas element. Initializing canvas is as simple as creating objects. The only thing that has to be passed to `fabric.Canvas` constructor is id of a canvas element that exists in a document.
 
@@ -67,9 +67,9 @@ var myCanvas = new fabric.Canvas('my-canvas', {
 });
 </pre>
 
-h2. Objects
+h2(#objects). Objects
 
-h3. Creating objects
+h3(#creating-objects). Creating objects
 
 You can create all kinds of shapes with fabric — simple ones like circle, rectangle, triangle, as well as complex ones like paths and path groups. Creating objects is very simple. Let's take a look at how to create a rectangle:
 
@@ -97,7 +97,7 @@ It's important to understand that when object is created in such way, it doesn't
 myCanvas.add(myCircle);
 </pre>
 
-h3. Object options
+h3(#object-options). Object options
 
 Note how we specified "width" and "height" of rectangle, and "radius" of circle. These properties are all part of the **initial options** that can be passed to an object initializer. Let's try creating a circle but this time with few more options passed in:
 
@@ -120,7 +120,7 @@ var myCircle = new fabric.Circle({
 });
 </pre>
 
-h3. Modifying objects
+h3(#modifying-objects). Modifying objects
 
 Once you create an object, you can modify its properties. Let's create a rectangle again, then try to change some of its properties:
 
@@ -151,7 +151,7 @@ circle.set({
 });
 </pre>
 
-h3. Chaining object methods
+h3(#chaining-methods). Chaining object methods
 
 For convenience, most of the object methods can be chained. For example, let's say we want to change both — opacity and coordinates of a circle object. One way to do this would be like so:
 
@@ -180,9 +180,9 @@ myCircle
   .setOpacity(0.25);
 </pre>
 
-h2. Canvas
+h2(#canvas). Canvas
 
-h3. Adding objects
+h3(#adding-objects). Adding objects
 
 After you have created a canvas it's time to finally draw something on it. You already know how to create an object, and how to create a canvas. The only missing link is **adding created object onto canvas**. Let's see how this is done:
 
@@ -229,7 +229,7 @@ We can now use canvas' `getObjects` method to see what exactly is contained with
 
 As you can see, `getObjects` returns an array of objects that exist on canvas. `getObjects` will return any object that's part of canvas, even if that object is not rendered. `getObjects` doesn't care if `renderAll` wasn't yet called on canvas, or if object was made transparent.
 
-h3. Removing objects
+h3(#removing-objects). Removing objects
 
 So we now know how to add objects to canvas. But what if an object is of no longer use to us? How to remove it? As surprising as it sounds, this is done via canvas' `remove` method:
 
@@ -256,9 +256,9 @@ canvas.remove(canvas.item(0));
 
 Very simple, isn't it?
 
-h3. Changing objects' z-index
+h3(#changing-zindex). Changing objects' z-index
 
-h3. Canvas background
+h3(#canvas-background). Canvas background
 
 By default canvas background is always white. But we can change it at any moment — either during canvas initialization (by passing `backgroundColor` property via options object) or by setting canvas' "backgroundColor" property directly, even after initialization:
 
@@ -269,9 +269,9 @@ var myCanvas = new fabric.Canvas('my-canvas', {
 myCanvas.backgroundColor = 'blue';
 </pre>
 
-h3. Clipping canvas
+h3(#clipping-canvas). Clipping canvas
 
-h3. Chaining
+h3(#chaining). Chaining
 
 Similarly to objects' methods like `set`, most of canvas' methods can be chained as well. A very simple example would be using `add` many times in a chained fashion:
 
@@ -287,4 +287,4 @@ canvas.clear().add(rect).centerObjectH(rect).centerObjectV(rect).renderAll();
 
 What's going on here? First canvas is cleared (`clear()`), then we add a rectangle to it (`add(rect)`), then we center that rectangle horizontally (`centerObjectH(rect)`), then we center it vertically (`centerObjectV(rect)`), and finally render all the changes (`renderAll()`).
 
-h3. Recalculating offset
+h3(#recalculating-offset). Recalculating offset
