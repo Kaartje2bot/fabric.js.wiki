@@ -1,5 +1,3 @@
-h1(#id). An HTML first-level heading
-
 - Installing and setting up
   - Creating canvas
 
