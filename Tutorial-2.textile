@@ -4,14 +4,14 @@
 ** "Creating objects":#wiki-creating-objects
 ** "Modifying objects":#wiki-modifying-objects
 ** "Chaining methods":#wiki-chaining-methods
-* "Canvas"
-** "Adding objects"
-** "Removing objects"
-** "Changing objects z-index"
-** "Canvas background"
-** "Clipping canvas"
-** "Chaining"
-** "Recalculating offset"
+* "Canvas":#wiki-
+** "Adding objects":#wiki-
+** "Removing objects":#wiki-
+** "Changing objects z-index":#wiki-
+** "Canvas background":#wiki-
+** "Clipping canvas":#wiki-
+** "Chaining":#wiki-
+** "Recalculating offset":#wiki-
 
 
 h2(#installing). Installing and setting up
