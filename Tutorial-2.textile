@@ -22,7 +22,7 @@
 * "Preventing object modification":#wiki-
 
 
-h2(#installing). Installing
+h2(#installing). Installing and setting up
 
 AW: need some advice here on how to install the script. I found out after looking at a demo and cutting and pasting the linked to file. Downloaded and unzipped the whole file weighs 80mb+ - ouch, surely a record
 
