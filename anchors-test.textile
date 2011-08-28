@@ -1,15 +1,11 @@
-* "Chapter 1":#wiki-chapter1
-** "Chapter 1.1":#wiki-chapter11
-* "Chapter 2":#wiki-chapter2
+* "Installing and setting up":#wiki-installing
+** "Creating canvas":#wiki-creating-canvas
+* "Objects":#wiki-objects
 
-h2(#chapter1). Chapter 1
-
-foobarbaz
-
-h3(#chapter11). Chapter 1.1
+h2(#installing). Installing and setting up
 
 foobarbaz
 
-h2(#chapter2). Chapter 2
+h2(#objects). Objects
 
 foobarbaz
