@@ -6,9 +6,13 @@
 ** "Chaining methods":#wiki-chaining-methods
 
 h2(#installing). Installing and setting up
+
 h3(#creating-canvas). Creating canvas
 
 h2(#objects). Objects
+
 h3(#creating-objects). Creating objects
+
 h3(#modifying-objects). Modifying objects
+
 h3(#chaining-methods). Chaining methods
