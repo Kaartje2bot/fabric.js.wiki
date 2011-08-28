@@ -3,9 +3,13 @@
 * "Chapter 2":#wiki-chapter2
 
 h2(#chapter1). Chapter 1
+
 foobarbaz
 
 h3(#chapter11). Chapter 1.1
 
+foobarbaz
+
 h2(#chapter2). Chapter 2
+
 foobarbaz
