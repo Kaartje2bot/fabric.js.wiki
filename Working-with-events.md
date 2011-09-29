@@ -9,6 +9,8 @@ The list of currently-existing events is as follows:
 **Object related**
 
 - object:moving — fired continuously during object movement
+- object:scaling - fired continuously during object scaling
+- object:rotating - fired continuously during object rotating
 - object:modified — fired after object is modified (moved, scaled, rotated)
 - object:selected — fired when object is selected
 
