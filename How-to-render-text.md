@@ -20,7 +20,7 @@ Note how "fontfamily" option specifies which font to use to render this text obj
   Cufon.registerFont({ "w": 162, "face":{ "font-family": "Delicious_500", "font-weight": 500, ...
 </pre>
 
-Here is a complete example.  Note that you must have fabric.js and the font.js file(s) located on your server.
+Here is a complete example.  Note that you must have fabric.js and the font.js files located on your server.
 
 	<html>
 		<head>
