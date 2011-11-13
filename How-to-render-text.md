@@ -19,3 +19,31 @@ Note how "fontfamily" option specifies which font to use to render this text obj
 <pre>
   Cufon.registerFont({ "w": 162, "face":{ "font-family": "Delicious_500", "font-weight": 500, ...
 </pre>
+
+Here is a complete example.  Note that you must have fabric.js and the font.js file(s) located on your server.
+
+	<html>
+		<head>
+			<title>Text Rendering Example</title>
+			<script src="fabric.js"></script>
+			<script src="Delicious_500.font.js"></script>
+		</head>
+		<body>
+			<canvas id="canvas" width="800" height="450" style="border:1px solid #000000"></canvas>
+			<script type="text/javascript">
+				var canvas = new fabric.Canvas('canvas');
+
+				var textObj = new fabric.Text('Hello Text!', { 
+					fontFamily: 'Delicious_500', 
+					left: 400,
+					top: 225,
+					fontSize: 80,
+					textAlign: "left",
+					fill:"#FF0000"  // Set text color to red
+				});
+
+				canvas.add(textObj);
+			</script>
+		</body>
+	</html>
+
