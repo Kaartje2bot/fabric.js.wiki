@@ -13,7 +13,7 @@ canvas.item(1); // second item
 
 Using `fabric.Object#set` method or one of the set* methods — `setFill`, `setWidth`, `setHeight`, `setOpacity`, etc.
 
-```
+```javascript
 rect.set('width', 100).set('height', 50);
 // or
 rect.set({ width: 100, height: 50 });
@@ -26,33 +26,41 @@ rect.setOpacity(0.5);
 
 Using "backgroundColor" property of `fabric.Element` instance.
 
-    canvas.backgroundColor = 'red';
-    // or
-    canvas.backgroundColor = rgba(0, 255, 0, 0.5);
+```javascript
+canvas.backgroundColor = 'red';
+// or
+canvas.backgroundColor = rgba(0, 255, 0, 0.5);
+```
 
 ## How can I clip canvas area?
 
 Using "clipTo" property of `fabric.Element` instance:
 
-    canvas.clipTo = function(ctx) {
-      ctx.arc(0, 0, 60, 0, Math.PI*2, true);
-    };
-    // or passing to fabric.Element options
-    new fabric.Element('myCanvas', {
-      clipTo: function(ctx) {
-        ctx.arc(0, 0, 60, 0, Math.PI*2, true);
-      }
-    });
+```javascript
+canvas.clipTo = function(ctx) {
+  ctx.arc(0, 0, 60, 0, Math.PI*2, true);
+};
+// or passing to fabric.Element options
+new fabric.Element('myCanvas', {
+  clipTo: function(ctx) {
+    ctx.arc(0, 0, 60, 0, Math.PI*2, true);
+  }
+});
+```
 
 ## How can I remove objects from canvas?
 
 You can remove all objects on canvas using "shortcut" method `clear()` of `fabric.Element` instance:
 
-    canvas.clear(); // removes all objects and redraws a canvas area
+```javascript
+canvas.clear(); // removes all objects and redraws a canvas area
+```
 
 You can remove individual objects using `remove()` method of `fabric.Element` instance. Note that `remove` accepts a reference to an object in question.
 
-    canvas.remove(myRect);
+```javascript
+canvas.remove(myRect);
+```
 
 ## My text is not displayed. What could be the problem?
 
@@ -62,4 +70,6 @@ It's likely that font file was not included. See wiki article on [how to render 
 
 By changing canvas `selection` property:
 
-    canvas.selection = false;
+```javascript
+canvas.selection = false;
+```
