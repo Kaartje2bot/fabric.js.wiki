@@ -1,3 +1,4 @@
 - Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - Make origin of transformation dynamic (not always centered)
 - Option to enter mode when rotation and resizing don't happen at the same time
+- Support generic object groups (currently only one group — active selection — can exist on canvas)
