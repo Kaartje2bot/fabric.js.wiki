@@ -16,9 +16,9 @@ canvas.add(new fabric.Text('foo', {
 
 Note how "fontfamily" option specifies which font to use to render this text object. In this case it's "Delicious_500" and it has to match what's defined in the font file:
 
-<pre>
-  Cufon.registerFont({ "w": 162, "face":{ "font-family": "Delicious_500", "font-weight": 500, ...
-</pre>
+```javascript
+Cufon.registerFont({ "w": 162, "face":{ "font-family": "Delicious_500", "font-weight": 500, ...
+```
 
 Here is a complete example.  Note that you must have fabric.js and the font.js files located on your server.
 
