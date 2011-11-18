@@ -31,7 +31,7 @@ Here is a complete example.  Note that you must have fabric.js and the font.js f
   </head>
   <body>
     <canvas id="canvas" width="800" height="450" style="border:1px solid #000000"></canvas>
-    <script type="text/javascript">
+    <script>
       var canvas = new fabric.Canvas('canvas');
 
       var textObj = new fabric.Text('Hello Text!', { 
