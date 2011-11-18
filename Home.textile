@@ -6,3 +6,4 @@ Welcome to the fabric.js wiki!
 * [[Preventing object modification]]
 * [[FAQ]]
 * [[Fabric.js template HTML file]]
+* [[Roadmap, TODO]]
