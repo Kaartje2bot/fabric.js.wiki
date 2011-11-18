@@ -35,7 +35,7 @@ The list of currently-existing events is as follows:
 
 **Example**
 
-<pre>
+```javascript
 // Outputting object's coordinates (in console's log) every time object is moved
 
 var canvas = new fabric.Element('my-canvas');
@@ -44,4 +44,4 @@ canvas.observe('object:moved', function(e) {
   var activeObject = e.memo.target;
   console.log(activeObject.get('left'), activeObject.get('top'));
 });
-</pre>
+```
