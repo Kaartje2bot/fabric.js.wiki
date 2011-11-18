@@ -6,13 +6,13 @@ Some of the free fonts are included as [examples under /lib/fonts](https://githu
 
 Once font file is present, you can add text object to canvas like this:
 
-<pre>
-  canvas.add(new fabric.Text('foo', { 
-    fontFamily: 'Delicious_500', 
-    left: 100, 
-    top: 100 
-  }));
-</pre>
+```javascript
+canvas.add(new fabric.Text('foo', { 
+  fontFamily: 'Delicious_500', 
+  left: 100, 
+  top: 100 
+}));
+```
 
 Note how "fontfamily" option specifies which font to use to render this text object. In this case it's "Delicious_500" and it has to match what's defined in the font file:
 
