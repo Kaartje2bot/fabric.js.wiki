@@ -25,4 +25,38 @@ circle.setGradientFill(canvas.getContext(), {
 });
 ```
 
-Notice how the gradient is defined by its top boundary (`x1`, `y1`), bottom boundary (`x2`, `y2`), and a set of color stops (`colorStops`).
+Notice how the gradient is defined by its top boundary (`x1`, `y1`), bottom boundary (`x2`, `y2`), and a set of color stops (`colorStops`) where each color stop is a key (in 0 to 1 range) and a value (any supported color).
+
+Here's an example of left-to-right, red-blue gradient:
+
+```javascript
+circle.setGradientFill(canvas.getContext(), { 
+  x1: 0,
+  y1: circle.height / 2,
+  x2: circle.width,
+  y2: circle.height / 2,
+  colorStops: {
+    0: "red",
+    1: "blue"
+  }
+});
+```
+
+And this is 5-stops rainbow gradient:
+
+```javascript
+circle.setGradientFill(canvas.getContext(), { 
+  x1: 0,
+  y1: circle.height / 2,
+  x2: circle.width,
+  y2: circle.height / 2,
+  colorStops: {
+    0: "red",
+    0.2: "orange",
+    0.4: "yellow",
+    0.6: "green",
+    0.8: "blue",
+    1: "purple"
+  }
+});
+```
