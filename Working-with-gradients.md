@@ -65,7 +65,7 @@ In addition, you can set the boundaries of the gradient (x1,y1, x2,y2) using per
 
 ```javascript
 var redToOrangeGradient = {
-  x1: "50%",   // For a vertical gradient, the x1 & y1 don't matter as long as they are the same
+  x1: "50%",  // For a vertical gradient, the x1 & y1 don't matter as long as they are the same
   y1: "0%",   // The top of the gradient will be at the top of the object
   x2: "50%",
   y2: "100%", // The bottom of the gradient will be at the bottom of the object
@@ -76,4 +76,4 @@ var redToOrangeGradient = {
 };
 ```
 
-Note that once the gradient has been created though, the percentages are changed internally to integer pixel values, so this gradient objectcannot be reused for another object of a different size.
+Note that once the gradient has been created though, the percentages are changed internally to integer pixel values, so this gradient object cannot be applied to another object of a different size.
