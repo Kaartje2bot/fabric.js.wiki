@@ -76,4 +76,4 @@ var redToOrangeGradient = {
 };
 ```
 
-Note that once the gradient has been created though, the percentages are changed internally to integer pixel values, so this gradient object cannot be applied to another object of a different size.
+Note that once the gradient has been applied to an object, the percentages are changed internally to integer pixel values, so this gradient object cannot be applied to another object of a different size.
