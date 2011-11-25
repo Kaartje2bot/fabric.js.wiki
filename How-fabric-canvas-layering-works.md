@@ -17,13 +17,13 @@ Becomes (for interactive canvas) markup like this:
 
 The order of various physical and functional "layers" of canvas:
 
-    [    canvas overlay image      ]
-                  ^
-    [   canvas object selection    ]
-                  ^
-    [        canvas objects        ]
-                  ^
-    [       canvas background      ]
-                  ^
-    [         div container        ]
+    [   canvas overlay image      ]
+         ^
+    [   canvas object selection   ]
+         ^
+    [   canvas objects            ]
+         ^
+    [   canvas background         ]
+         ^
+    [   div container             ]
 
