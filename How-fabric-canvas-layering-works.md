@@ -1,13 +1,13 @@
 Markup like this:
 ```html
-<div>
+<div id="wrapper">
   <canvas id="c"></canvas>
 </div>
 ```
 
 Becomes (for interactive canvas) markup like this:
 ```html
-<div>
+<div id="wrapper">
   <div class="canvas-container">
     <canvas class="upper-canvas"></canvas>
     <canvas class="lower-canvas" id="c"></canvas>
@@ -16,14 +16,16 @@ Becomes (for interactive canvas) markup like this:
 ```
 
 The order of various physical and functional "layers" of canvas:
-
-    [   canvas overlay image      ]
+```text
+canvas overlay image      //   canvas.overlayImage
          ^
-    [   canvas object selection   ]
+canvas object selection   //   (only visually represented)
          ^
-    [   canvas objects            ]
+canvas objects            //   canvas.getObjects()
          ^
-    [   canvas background         ]
+canvas background image   //   canvas.setBackgroundImage(...)
          ^
-    [   div container             ]
-
+canvas background color   //   canvas.backgroundColor = ...
+         ^
+div container             //   document.getElementById('wrapper')
+```
