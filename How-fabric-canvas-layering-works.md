@@ -17,17 +17,17 @@ Becomes (for interactive canvas) markup like this:
 
 The order of various physical and functional "layers" of canvas:
 ```text
-canvas overlay image      //  canvas.overlayImage
+canvas overlay image      // canvas.overlayImage
          ^
-canvas clipped area       //  canvas.clipTo
+canvas clipped area       // canvas.clipTo
          ^
-canvas object selection   //  (only visually represented)
+canvas object selection   // (only visually represented)
          ^
-canvas objects            //  canvas.getObjects()
+canvas objects            // canvas.getObjects()
          ^
-canvas background image   //  canvas.backgroundImage
+canvas background image   // canvas.backgroundImage
          ^
-canvas background color   //  canvas.backgroundColor
+canvas background color   // canvas.backgroundColor
          ^
-div container             //  document.getElementById('wrapper')
+div container             // document.getElementById('wrapper')
 ```
