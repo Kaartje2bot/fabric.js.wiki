@@ -17,6 +17,8 @@ Becomes (for interactive canvas) markup like this:
 
 The order of various physical and functional "layers" of canvas:
 ```text
+after:render callback     // canvas.observe('after:render', function(){ ... })
+         ^
 canvas overlay image      // canvas.overlayImage
          ^
 canvas clipped area       // canvas.clipTo
