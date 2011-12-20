@@ -4,4 +4,5 @@
 - Support generic object groups (currently only one group — active selection — can exist on canvas)
 - Better SVG support (some of the current failures: [ticket 1](https://github.com/kangax/fabric.js/issues/33), [ticket 2](https://github.com/kangax/fabric.js/issues/70))
 - Separate object control from rendering (e.g. to render statically, without including "controls" module)
-- Support "static" fabric instance (without events; maybe move dynamic interactions into a module)
+- <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
+- Support pinch-based scaling of objects on touch devices
