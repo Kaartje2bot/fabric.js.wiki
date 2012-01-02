@@ -6,3 +6,4 @@
 - Separate object control from rendering (e.g. to render statically, without including "controls" module)
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
 - Support pinch-based scaling of objects on touch devices
+- SVG export
