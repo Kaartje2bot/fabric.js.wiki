@@ -7,3 +7,4 @@
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
 - Support pinch-based scaling of objects on touch devices
 - <del>SVG export</del>
+- Fix all bugs in the issue tracker
