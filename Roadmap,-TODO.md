@@ -8,3 +8,4 @@
 - Support pinch-based scaling of objects on touch devices
 - <del>SVG export</del>
 - Fix all bugs in the issue tracker
+- Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)
