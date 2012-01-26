@@ -48,3 +48,5 @@ Here is a complete example.  Note that you must have fabric.js and the font.js f
   </body>
 </html>
 ```
+
+See [this workaround](https://github.com/kangax/fabric.js/issues/44#issuecomment-1828112) if text bounds are rendered incorrectly.
