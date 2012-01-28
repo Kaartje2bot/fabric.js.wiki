@@ -1,0 +1,2 @@
+- left/top values of all objects correspond to an object's center
+- fabric doesn't yet work with node 0.6.8
