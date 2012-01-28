@@ -9,3 +9,4 @@ Welcome to the fabric.js wiki!
 * [[FAQ]]
 * [[Fabric.js template HTML file]]
 * [[Roadmap, TODO]]
+* [[Fabric gotchas]]
