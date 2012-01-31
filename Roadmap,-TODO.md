@@ -5,7 +5,6 @@
 - Better SVG support (some of the current failures: [ticket 1](https://github.com/kangax/fabric.js/issues/33), [ticket 2](https://github.com/kangax/fabric.js/issues/70))
 - <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
-- Support pinch-based scaling of objects on touch devices
 - <del>SVG export</del>
 - Fix all bugs in the issue tracker
 - Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)
