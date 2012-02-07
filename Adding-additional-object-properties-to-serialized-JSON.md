@@ -1,16 +1,16 @@
-Q: How to add additional object properties to serialized with JSON.stringify(obj) and JSON.loadFromJSON(obj)
+To add additional object properties when serializing objects with `JSON.stringify(obj)` and loading with `JSON.loadFromJSON(json)`:
 
-S: add your properties to 
-toObject:
+1) properties should be returned from `toObject` method of `fabric.Object`:
 https://github.com/kangax/fabric.js/blob/master/src/object.class.js#L164
+or from `toObject` method of a more specific "class".
 
-and
-stateProperties:
+2) properties should be added to `stateProperties` array of `fabric.Object`:
 https://github.com/kangax/fabric.js/blob/master/src/object.class.js#L61
+or to `stateProperties` of a more specific "class"
 
-//**********************************************************
+E.g.: adding lockMovementX, lockMovementY, lockRotation, etc...
 
-i.e. adding lockMovementX, lockMovementY, lockRotation, etc...
+```js
  /**
      * Returns an object representation of an instance
      * @method toObject
@@ -42,11 +42,11 @@ i.e. adding lockMovementX, lockMovementY, lockRotation, etc...
 	lockUniScaling: this.lockUniScaling,
 	lockRotation: this.lockRotation
       };
-
-i.e.
-adding lockMovementX, lockMovementY, lockScalingX, etc...
-
- stateProperties:  ('top left width height scaleX scaleY flipX flipY ' +
+```
+...
+```js
+stateProperties:  ('top left width height scaleX scaleY flipX flipY ' +
                       'theta angle opacity cornersize fill overlayFill stroke ' +
                       'strokeWidth fillRule borderScaleFactor transformMatrix ' +
-                      'selectable lockMovementX lockMovementY lockScalingX lockScalingY lockUniScaling lockRotation').split(' '),
+                      'selectable lockMovementX lockMovementY lockScalingX lockScalingY lockUniScaling lockRotation').split(' ')
+```
