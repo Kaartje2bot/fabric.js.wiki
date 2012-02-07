@@ -6,9 +6,9 @@ or from `toObject` method of a more specific "class".
 
 2) properties should be added to `stateProperties` array of `fabric.Object`:
 https://github.com/kangax/fabric.js/blob/master/src/object.class.js#L61
-or to `stateProperties` of a more specific "class"
+or to `stateProperties` of a more specific "class".
 
-E.g.: adding lockMovementX, lockMovementY, lockRotation, etc...
+Example of adding "lockMovementX", "lockMovementY", "lockRotation", etc.
 
 ```js
  /**
