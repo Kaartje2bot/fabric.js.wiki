@@ -13,6 +13,8 @@ The list of currently-existing events is as follows:
 - object:rotating - fired continuously during object rotating
 - object:modified — fired after object is modified (moved, scaled, rotated)
 - object:selected — fired when object is selected
+- object:over — fired when mouse is over object
+- object:out — fired when mouse is moved away from object
 
 **Selection related**
 
@@ -44,4 +46,27 @@ canvas.observe('object:moved', function(e) {
   var activeObject = e.memo.target;
   console.log(activeObject.get('left'), activeObject.get('top'));
 });
+```
+
+```javascript
+// piggyback on `canvas.findTarget`, to fire "object:over" and "object:out" events
+canvas.findTarget = (function(originalFn) {
+  return function() {
+    var target = originalFn.apply(this, arguments);
+    if (target) {
+      if (this._hoveredTarget !== target) {
+        canvas.fire('object:over', { target: target });
+        if (this._hoveredTarget) {
+          canvas.fire('object:out', { target: this._hoveredTarget });
+        }
+        this._hoveredTarget = target;
+      }
+    }
+    else if (this._hoveredTarget) {
+      canvas.fire('object:out', { target: this._hoveredTarget });
+      this._hoveredTarget = null;
+    }
+    return target;
+  };
+})(canvas.findTarget);
 ```
