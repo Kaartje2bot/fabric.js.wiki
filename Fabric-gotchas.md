@@ -2,4 +2,4 @@
 
 - SVG parsing doesn't work with node 0.6.8. [This is due to one of fabric dependencies — o3-xml](https://github.com/ajaxorg/node-o3-xml/issues/23#issuecomment-3705238).
 
-- `new fabric.Canvas('foo')` wraps `<canvas id="foo">` element with a `<div>` one, and adds another (absolutely positioned) canvas element on top of existing canvas (the one with id="foo"). This only happens for dynamic canvases, not static ones (`fabric.StaticCanvas`).
+- `new fabric.Canvas('foo')` wraps `<canvas id="foo">` element with a `<div>` one, and adds another (absolutely positioned) canvas element on top of existing canvas (the one with id="foo"). This only happens for dynamic canvases (`fabric.Canvas`), not static ones (`fabric.StaticCanvas`).
