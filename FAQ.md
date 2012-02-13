@@ -62,6 +62,18 @@ You can remove individual objects using `remove()` method of `fabric.Element` in
 canvas.remove(myRect);
 ```
 
+## How can I remove group from canvas?
+
+To remove a group, walk through each object in a group and manually remove it from canvas.
+
+```js
+if (canvas.getActiveGroup()) {
+  canvas.getActiveGroup().forEachObject(function(a) {
+    canvas.remove(a);
+  });
+}
+```
+
 ## My text is not displayed. What could be the problem?
 
 It's likely that font file was not included. See wiki article on [how to render text](https://github.com/kangax/fabric.js/wiki/How-to-render-text).
