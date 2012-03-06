@@ -6,3 +6,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
 * **scroll kit** - [Create knockout standalone webpages](http://scrollkit.com/)
 * **bubble ideas** - [Private executive network](http://bubbleideas.com/)
+* **easel.ly** — [Create infographics online](http://easel.ly)
