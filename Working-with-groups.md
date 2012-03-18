@@ -1,4 +1,4 @@
-You can group any number of regular canvas objects — rectangles, circles, images, paths — into groups. Groups are simply sets of objects rendered together. From the user point of view, groups are represented as one object. User can move them, resize, rotate, and so on.
+You can group any number of regular canvas objects — rectangles, circles, images, paths — into groups. Groups are simply sets of objects rendered together. From the user point of view, groups are represented as one object. User can move them, resize, rotate, and so on. Groups created programmatically can even be "grouped" together by a user, using regular object selection.
 
 Here's an example of creating 2 different fabric groups. First group is a set of 2 objects — red rectangle and green circle. Second group is a set of 3 objects — red circle, green circle, and blue circle.
 
@@ -37,3 +37,13 @@ fabric.Image.fromURL('http://localhost:4000/assets/pug.jpg', function(img) {
   });
 });
 ```
+
+Similar to other objects, groups can be serialized (into fabric's JSON representation) and populated from JSON (that same fabric's JSON representation).
+
+Some of the most notable group methods are:
+
+`getObjects` — returns an array of objects in a group<br>
+`size` — represents a number of objects in a group<br>
+`contains` — returns true if an object is contained within a group<br>
+`item` — returns object at a specified index in a group<br>
+`forEachObject` — invokes callback for each object in a group
