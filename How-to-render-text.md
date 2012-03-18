@@ -51,4 +51,4 @@ Here is a complete example.  Note that you must have fabric.js and the font.js f
 
 See [this workaround](https://github.com/kangax/fabric.js/issues/44#issuecomment-1828112) if text bounds are rendered incorrectly.
 
-Here is a jsFiddle page with fonts preloaded: [Link](http://jsfiddle.net/9mGSp/)
+Here is a jsFiddle page with fonts preloaded: [Link](http://jsfiddle.net/9mGSp/1/)
