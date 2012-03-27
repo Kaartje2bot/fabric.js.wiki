@@ -70,3 +70,22 @@ canvas.findTarget = (function(originalFn) {
   };
 })(canvas.findTarget);
 ```
+
+```javascript
+//piggyback on mouseup for object mouseup
+main.canvas._onMouseUp = (function(originalFn) {
+	return function(e) {
+		_this = main.canvas;
+		_this.__onMouseUp(e);
+		if (_this.getActiveObject()) {
+			_this.fire('object:mouseup', { target: _this.getActiveObject() }, e);	
+		}
+        	removeListener(fabric.document, 'mouseup', _this._onMouseUp);
+        	fabric.isTouchSupported && removeListener(fabric.document, 'touchend', _this._onMouseUp);
+       		removeListener(fabric.document, 'mousemove', _this._onMouseMove);
+        	fabric.isTouchSupported && removeListener(fabric.document, 'touchmove', _this._onMouseMove);
+        	addListener(_this.upperCanvasEl, 'mousemove', _this._onMouseMove);
+       		fabric.isTouchSupported && addListener(_this.upperCanvasEl, 'touchmove', _this._onMouseMove);
+	};
+})(main.canvas.setActiveObject);
+```
