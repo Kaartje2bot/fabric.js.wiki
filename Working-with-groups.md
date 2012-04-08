@@ -54,14 +54,36 @@ You can add/remove objects from group in 2 ways — with update of group dimensi
 
 ```js
 // to add rectangle at the center of a group (left=0, top=0)
-group.add(new fabric.Rect({ width: 20, height: 20, fill: 'yellow' }));
+group.add(new fabric.Rect({ 
+  width: 20, 
+  height: 20, 
+  fill: 'yellow'
+}));
 
 // to add rectangle 100 px off the center of the group
-group.add(new fabric.Rect({ width: 20, height: 20, fill: 'yellow', left: 100, top: 100 }));
+group.add(new fabric.Rect({ 
+  width: 20, 
+  height: 20, 
+  fill: 'yellow', 
+  left: 100, 
+  top: 100
+}));
 
 // to add rectangle at the center of a group AND update group's dimensions
-group.addWithUpdate(new fabric.Rect({ width: 20, height: 20, fill: 'yellow', left: group.get('left'), top: group.get('top') }));
+group.addWithUpdate(new fabric.Rect({ 
+  width: 20, 
+  height: 20, 
+  fill: 'yellow', 
+  left: group.get('left'), 
+  top: group.get('top')
+}));
 
 // to add rectangle at 100 px off the center of a group AND update group's dimensions
-group.addWithUpdate(new fabric.Rect({ width: 20, height: 20, fill: 'yellow', left: group.get('left') + 100, top: group.get('top') + 100 }));
+group.addWithUpdate(new fabric.Rect({
+  width: 20,
+  height: 20,
+  fill: 'yellow',
+  left: group.get('left') + 100,
+  top: group.get('top') + 100
+}));
 ```
