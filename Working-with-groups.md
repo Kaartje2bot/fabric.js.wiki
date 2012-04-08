@@ -87,3 +87,19 @@ group.addWithUpdate(new fabric.Rect({
   top: group.get('top') + 100
 }));
 ```
+
+Here's an example of creating a group with 2 objects *already existing* on canvas:
+
+```js
+// create group with copies of existing (2) objects
+var group = new fabric.Group([
+  canvas.item(0).clone(),
+  canvas.item(1).clone()
+]);
+
+// remove all objects and re-render
+canvas.clear().renderAll();
+
+// add group onto canvas
+canvas.add(group);
+```
