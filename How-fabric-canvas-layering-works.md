@@ -28,6 +28,8 @@ canvas clipped area       // canvas.clipTo
          ^
 canvas object selection   // (only visually represented)
          ^
+canvas objects' controls  // (only visually represented; rendered implicitly by drawCorners, drawBorders)
+         ^
 canvas objects            // canvas.getObjects()
          ^
 canvas background image   // canvas.backgroundImage
