@@ -1,4 +1,5 @@
 Markup like this:
+
 ```html
 <div id="wrapper">
   <canvas id="c"></canvas>
