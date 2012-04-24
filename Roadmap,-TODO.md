@@ -9,3 +9,4 @@
 - Fix all bugs in the issue tracker
 - Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
+- Support curved text
