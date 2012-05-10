@@ -7,6 +7,6 @@
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
 - <del>SVG export</del>
 - Fix all bugs in the issue tracker
-- Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)
+- <del>Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)</del>
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
 - Support curved text
