@@ -1,7 +1,6 @@
 - Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - Make origin of transformation dynamic (not always centered)
 - Option to enter mode when rotation and resizing don't happen at the same time
-- Support generic object groups (currently only one group — active selection — can exist on canvas)
 - Better SVG support (some of the current failures: [ticket 1](https://github.com/kangax/fabric.js/issues/33), [ticket 2](https://github.com/kangax/fabric.js/issues/70))
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
@@ -13,3 +12,4 @@ Completed:
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
 - <del>SVG export</del>
 - <del>Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)</del>
+- <del>Support generic object groups (currently only one group — active selection — can exist on canvas)</del>
