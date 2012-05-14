@@ -5,6 +5,8 @@
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
 - Support curved text
+- Support Node 0.6x
+- object.on, object.off
 
 Completed:
 
