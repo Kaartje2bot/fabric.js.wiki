@@ -5,11 +5,11 @@
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
 - Support curved text
-- Support Node 0.6x
 - object.on, object.off
 
 Completed:
 
+- <del>Support Node 0.6x</del>
 - <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
 - <del>SVG export</del>
