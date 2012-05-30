@@ -1,6 +1,6 @@
 - Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - Make origin of transformation dynamic (not always centered)
-- Better SVG support (some of the current failures: [issue 33](https://github.com/kangax/fabric.js/issues/33), [issue 165](https://github.com/kangax/fabric.js/issues/165))
+- Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
 - Support curved text
