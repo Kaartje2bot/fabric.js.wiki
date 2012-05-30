@@ -1,6 +1,5 @@
 - Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - Make origin of transformation dynamic (not always centered)
-- Option to enter mode when rotation and resizing don't happen at the same time
 - Better SVG support (some of the current failures: [ticket 1](https://github.com/kangax/fabric.js/issues/33), [ticket 2](https://github.com/kangax/fabric.js/issues/70))
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously)
@@ -9,6 +8,7 @@
 
 Completed:
 
+- <del>Option to enter mode when rotation and resizing don't happen at the same time</del>
 - <del>Support Node 0.6x</del>
 - <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
