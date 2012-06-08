@@ -11,3 +11,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **BoxySign.com** - [Sign documents using Dropbox](http://boxysign.com)
 * **Graduation project** - [Will the typography creation become a collective process?](http://www.lunionfaitlafonte.be/02compose/compose.php)
 * **Neon.js** - [Neume Editor Online](http://ddmal.music.mcgill.ca/neon)
+* **Lunionfaitlafonte.be** - [the site of the creation of a extraordinary collective typography](http://www.lunionfaitlafonte.be)
