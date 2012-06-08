@@ -10,3 +10,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **catifier.com** — [Add some cats to the picture of space](http://catifier.com)
 * **BoxySign.com** - [Sign documents using Dropbox](http://boxysign.com)
 * **Graduation project** - [Will the typography creation become a collective process?](http://www.lunionfaitlafonte.be/02compose/compose.php)
+* **Neon.js** - [Neume Editor Online](http://ddmal.music.mcgill.ca/neon)
