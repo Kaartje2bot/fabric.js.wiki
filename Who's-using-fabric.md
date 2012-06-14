@@ -8,6 +8,6 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **bubble ideas** - [Private executive network](http://bubbleideas.com/)
 * **easel.ly** — [Create infographics online](http://easel.ly)
 * **catifier.com** — [Add some cats to the picture of space](http://catifier.com)
-* **BoxySign.com** - [Sign documents using Dropbox](http://boxysign.com)
+* **boxysign.com** - [Share and sign documents with just a link](http://boxysign.com)
 * **Neon.js** - [Neume Editor Online](http://ddmal.music.mcgill.ca/neon)
 * **Lunionfaitlafonte.be** - [the site of the creation of a extraordinary collective typography](http://www.lunionfaitlafonte.be)
