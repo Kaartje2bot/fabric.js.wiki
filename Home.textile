@@ -5,6 +5,7 @@ Welcome to the fabric.js wiki!
 * [[How fabric canvas layering works]]
 * [[Working with events]]
 * [[Working with gradients]]
+* [[Working with groups]]
 * [[Preventing object modification]]
 * [[FAQ]]
 * [[Fabric.js template HTML file]]
