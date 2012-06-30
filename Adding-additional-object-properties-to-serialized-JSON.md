@@ -1,4 +1,4 @@
-To add additional object properties when serializing objects with `JSON.stringify(obj)` and loading with `JSON.loadFromJSON(json)`:
+To add additional object properties when serializing objects with `JSON.stringify(obj)` and loading with `canvas.loadFromJSON(json)`:
 
 1) properties should be returned from `toObject` method of `fabric.Object`:
 https://github.com/kangax/fabric.js/blob/master/src/object.class.js#L164
