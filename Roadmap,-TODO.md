@@ -4,7 +4,6 @@
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
-- object.on, object.off
 
 Completed:
 
@@ -15,3 +14,4 @@ Completed:
 - <del>SVG export</del>
 - <del>Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)</del>
 - <del>Support generic object groups (currently only one group — active selection — can exist on canvas)</del>
+- <del>object.on, object.off</del>
