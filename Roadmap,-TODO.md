@@ -1,4 +1,3 @@
-- Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - Make origin of transformation dynamic (not always centered)
 - Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
 - Fix all bugs in the issue tracker
@@ -7,6 +6,7 @@
 
 Completed:
 
+- <del>Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)</del>
 - <del>Option to enter mode when rotation and resizing don't happen at the same time</del>
 - <del>Support Node 0.6x</del>
 - <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
