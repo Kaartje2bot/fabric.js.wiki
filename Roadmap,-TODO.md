@@ -1,6 +1,5 @@
 - Make origin of transformation dynamic (not always centered)
 - Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
-- Support for dotted lines
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
