@@ -71,6 +71,7 @@ if (canvas.getActiveGroup()) {
   canvas.getActiveGroup().forEachObject(function(a) {
     canvas.remove(a);
   });
+  canvas.discardActiveGroup();
 }
 ```
 
