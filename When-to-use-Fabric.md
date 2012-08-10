@@ -13,3 +13,4 @@ Things Fabric is **not so good** at:
 - Non-trivial collision detection (e.g. per-pixel or per-curve)
 - Non-trivial charts (nothing outside of the box, although possible to create chart abstractions)
 - Grabbing objects via non-transparent content (not only through bounding box)
+- Sprite-based animation (nothing outside of the box, although possible to create sprite abstractions)
