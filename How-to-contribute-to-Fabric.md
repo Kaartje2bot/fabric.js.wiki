@@ -1,6 +1,7 @@
 ## Filing bugs
 
-If you think you found a bug in Fabric, please [create a jsfiddle](http://jsfiddle.net) with a minimal test case, demonstrating the bug. [Create an issue](https://github.com/kangax/fabric.js/issues/new) with the link to jsfiddle.
+If you think you found a bug in Fabric, please [create a jsfiddle](http://jsfiddle.net) with a minimal test case, demonstrating the bug.
+You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) with the link to jsfiddle.
 
 ## Patching a bug or adding feature
 
