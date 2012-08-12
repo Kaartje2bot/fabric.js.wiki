@@ -11,3 +11,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **boxysign.com** - [Share and sign documents with just a link](http://boxysign.com)
 * **Neon.js** - [Neume Editor Online](http://ddmal.music.mcgill.ca/neon)
 * **Lunionfaitlafonte.be** - [the site of the creation of a extraordinary collective typography](http://www.lunionfaitlafonte.be)
+* **Meme Captain** - [meme generator](http://memecaptain.com/)
