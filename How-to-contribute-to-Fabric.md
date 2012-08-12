@@ -14,11 +14,14 @@ Before filing a bug or adding a patch, you might want to get familiar with Fabri
 - http://www.slideshare.net/kangax/fabric-falsy-values-8067834
 - http://www.slideshare.net/kangax/fabricjs-building-acanvaslibrarybk
 - https://github.com/kangax/fabric.js/wiki/How-fabric-canvas-layering-works
-- [other wiki pages](https://github.com/kangax/fabric.js/wiki)
 
-.. or gotchas:
+gotchas:
 
 - https://github.com/kangax/fabric.js/wiki/Fabric-gotchas
+
+or just general notes:
+
+- [wiki pages](https://github.com/kangax/fabric.js/wiki)
 
 ## Code style, notes
 
