@@ -1,0 +1,38 @@
+## Filing bugs
+
+If you think you found a bug in Fabric, please create a jsfiddle with a minimal test case, demonstrating the bug. [Create an issue](https://github.com/kangax/fabric.js/issues/new) with the link to jsfiddle.
+
+## Patching a bug or adding feature
+
+Please open a pull request (see ["Using pull requests"](https://help.github.com/articles/using-pull-requests/)) with a fix.
+
+## Fabric architecture
+
+- http://www.slideshare.net/kangax/fabric-falsy-values-8067834
+- http://www.slideshare.net/kangax/fabricjs-building-acanvaslibrarybk
+
+## Code style
+
+- 2 spaces, no tabs
+- semicolons required
+- explicit blocks
+- camelCase
+
+## Building fabric
+
+1. [Install Node.js](https://github.com/joyent/node/wiki/Installation)
+2. Build distribution file
+```sh
+node build.js
+```
+
+## Testing fabric
+When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit). You can run entire test suite like so (from within Fabric's root directory):
+
+```sh
+> npm test
+```
+
+## Adding documentation
+
+Fabric uses JSDoc-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
