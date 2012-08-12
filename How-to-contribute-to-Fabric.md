@@ -18,12 +18,13 @@ Before filing a bug or adding a patch, you might want to get familiar with Fabri
 
 - https://github.com/kangax/fabric.js/wiki/Fabric-gotchas
 
-## Code style
+## Code style, notes
 
 - 2 spaces, no tabs
 - semicolons required
 - explicit blocks
 - camelCase
+- `fabric.document`/`fabric.window` (not just `document`/`window`)
 
 ## Building fabric
 
