@@ -40,7 +40,7 @@ node build.js
 ```
 
 ## Testing fabric
-When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit). You can run entire test suite like so (from within Fabric's root directory):
+When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit, and under corresponding module). You can run entire test suite like so (from within Fabric's root directory):
 
 ```sh
 > npm test
@@ -48,4 +48,4 @@ When fixing bugs or adding new features, it's highly advisable to add a correspo
 
 ## Adding documentation
 
-Fabric uses JSDoc-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
+Fabric uses [JSDoc](http://code.google.com/p/jsdoc-toolkit/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
