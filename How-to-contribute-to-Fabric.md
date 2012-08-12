@@ -5,7 +5,7 @@ You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) w
 
 ## Patching a bug or adding feature
 
-Please open a pull request (see ["Using pull requests"](https://help.github.com/articles/using-pull-requests/)) with a fix.
+If you're definitely certain about a bug or feature, please open a pull request (see ["Using pull requests"](https://help.github.com/articles/using-pull-requests/)) with a fix.
 
 ## Architecture and gotchas
 
