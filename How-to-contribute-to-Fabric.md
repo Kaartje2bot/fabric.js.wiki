@@ -7,10 +7,16 @@ You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) w
 
 Please open a pull request (see ["Using pull requests"](https://help.github.com/articles/using-pull-requests/)) with a fix.
 
-## Fabric architecture
+## Architecture and gotchas
+
+Before filing a bug or adding a patch, you might want to get familiar with Fabric's architecture:
 
 - http://www.slideshare.net/kangax/fabric-falsy-values-8067834
 - http://www.slideshare.net/kangax/fabricjs-building-acanvaslibrarybk
+
+.. or gotchas:
+
+- https://github.com/kangax/fabric.js/wiki/Fabric-gotchas
 
 ## Code style
 
