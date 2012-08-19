@@ -4,6 +4,7 @@
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
 - Animate multiple properties
+- Per-character text selection
 
 Completed:
 
