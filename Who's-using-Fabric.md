@@ -13,3 +13,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Lunionfaitlafonte.be** - [the site of the creation of a extraordinary collective typography](http://www.lunionfaitlafonte.be)
 * **Meme Captain** - [meme generator](http://memecaptain.com/)
 * **Cover Designer** - [Create a cover for your Facebook timeline](http://fbcover-designer.com)
+* **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
