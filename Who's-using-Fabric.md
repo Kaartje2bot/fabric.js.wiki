@@ -14,3 +14,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Meme Captain** - [meme generator](http://memecaptain.com/)
 * **Cover Designer** - [Create a cover for your Facebook timeline](http://fbcover-designer.com)
 * **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
+* **Egyptian Sarcasm Society** - [Editor for creating rage comics and memes](http://www.ess.mx/builder/)
