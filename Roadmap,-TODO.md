@@ -4,8 +4,8 @@
 - Support curved text
 - Animate multiple properties
 - Per-character text selection
-- Support for SVG patterns
-- Clipping canvas to fabric shape
+- Support SVG patterns
+- Clip canvas to fabric shape
 
 Completed:
 
