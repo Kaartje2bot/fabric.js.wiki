@@ -2,13 +2,13 @@
 - Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
-- Animate multiple properties
 - Per-character text selection
 - Support SVG patterns
 - Clip canvas to fabric shape
 
 Completed:
 
+- <del>Animate multiple properties</del>
 - <del>Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))</del>
 - <del>Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)</del>
 - <del>Option to enter mode when rotation and resizing don't happen at the same time</del>
