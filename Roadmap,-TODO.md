@@ -5,6 +5,7 @@
 - Per-character text selection
 - Support SVG patterns
 - Clip canvas to fabric shape
+- Color animation
 
 Completed:
 
