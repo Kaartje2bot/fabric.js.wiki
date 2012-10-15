@@ -1,11 +1,11 @@
 - Make origin of transformation dynamic (not always centered)
-- Fix all bugs in the issue tracker
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
 - Per-character text selection
 - Support SVG patterns
 - Clip canvas to fabric shape
 - Color animation
+- Fix all bugs in the issue tracker
 
 Completed:
 
