@@ -16,3 +16,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
 * **Egyptian Sarcasm Society** - [Editor for creating rage comics and memes](http://www.ess.mx/builder/)
 * **Cupcake Wrapper Creator** - [Make Custom Printable Cupcake Wrappers](http://www.makecupcakewrappers.com/Custom/Design)
+* **Custom T-Shirt Weekend Project** — [Custom T-Shirts](http://tshirts.imomin.com/)
