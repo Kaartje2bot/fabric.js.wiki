@@ -3,6 +3,7 @@
 - Support curved text
 - Per-character text selection
 - Support SVG patterns
+- "text-align: justify" for text
 - Clip canvas to fabric shape
 - Color animation
 - Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
