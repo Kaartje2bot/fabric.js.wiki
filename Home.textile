@@ -1,5 +1,6 @@
 Welcome to the fabric.js wiki!
 
+* [[Love Fabric? Help us by...]]
 * [[Who's using Fabric]]
 * [[When to use Fabric]]
 * [[FAQ]]
