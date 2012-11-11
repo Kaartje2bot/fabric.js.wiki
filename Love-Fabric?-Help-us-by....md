@@ -1,5 +1,5 @@
 - Improving [documentation](http://fabricjs.com/docs/)
-- Finding SVG failures
+- Finding SVG failures (in [existing suite](http://fabricjs.com/svg_rendering/) or elsewhere)
 - Finding [test failures](http://fabricjs.com/test/) (general or in specific browsers)
 - Confirming/fixing bugs in [issue tracker](https://github.com/kangax/fabric.js/issues)
 - Answering on [google group](https://groups.google.com/forum/#!forum/fabricjs)
