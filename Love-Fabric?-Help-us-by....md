@@ -6,6 +6,6 @@
 - Answering on [google group](https://groups.google.com/forum/#!forum/fabricjs)
 - Spreading the <del>word</del> love (twitter, google+, blogs, forums, stackoverflow)
 - Designing Fabric [home page](http://fabricjs.com) or logo
-- Creating [demos](http://fabricjs.com/demos)/examples
-- Writing tutorials/tips
-- Translating existing tutorials/[articles](http://msdn.microsoft.com/en-us/magazine/jj714178.aspx)
+- Creating [demos/examples](http://fabricjs.com/demos)
+- Writing tutorials/articles
+- Translating existing [tutorials/articles](http://msdn.microsoft.com/en-us/magazine/jj714178.aspx)
