@@ -17,3 +17,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Egyptian Sarcasm Society** - [Editor for creating rage comics and memes](http://www.ess.mx/builder/)
 * **Cupcake Wrapper Creator** - [Make Custom Printable Cupcake Wrappers](http://www.makecupcakewrappers.com/Custom/Design)
 * **Weekend Project** — [Custom T-Shirts](http://tshirts.imomin.com/)
+* **Printing documents editor** - [Create your own calendar](http://www.tlac-sevt.sk/nastenne-kalendare) (Click the biggest blue button on page to get to the editor)
