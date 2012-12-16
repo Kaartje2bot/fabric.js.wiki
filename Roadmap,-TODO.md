@@ -1,4 +1,3 @@
-- Make origin of transformation dynamic (not always centered)
 - Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
 - Support curved text
 - Per-character text selection
@@ -12,6 +11,7 @@
 
 Completed:
 
+- <del>Make origin of transformation dynamic (not always centered)</del>
 - <del>Animate multiple properties</del>
 - <del>Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))</del>
 - <del>Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)</del>
