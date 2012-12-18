@@ -2,7 +2,6 @@
 - Support curved text
 - Per-character text selection
 - Support SVG patterns
-- "text-align: justify" for text
 - Clip canvas to fabric shape
 - Color animation
 - Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
@@ -11,6 +10,7 @@
 
 Completed:
 
+- <del>"text-align: justify" for text</del>
 - <del>Make origin of transformation dynamic (not always centered)</del>
 - <del>Animate multiple properties</del>
 - <del>Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))</del>
