@@ -31,6 +31,22 @@ or just general notes:
 - camelCase
 - `fabric.document`/`fabric.window` (not just `document`/`window`)
 
+## Documentation
+
+Fabric uses [JSDoc toolkit](https://code.google.com/p/jsdoc-toolkit/) for documentation. An example of documenting a method:
+```js
+/**
+ * Capitalizes a string
+ * @memberOf fabric.util.string
+ * @method capitalize
+ * @param {String} string String to capitalize
+ * @return {String} Capitalized version of a string
+ */
+function capitalize(string) {
+  return string.charAt(0).toUpperCase() + string.slice(1).toLowerCase();
+}
+```
+
 ## Building fabric
 
 1. [Install Node.js](https://github.com/joyent/node/wiki/Installation)
@@ -40,7 +56,7 @@ node build.js
 ```
 
 ## Testing fabric
-When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit, and under corresponding module). You can run entire test suite like so (from within Fabric's root directory):
+When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit, and under corresponding module). Fabric uses [QUnit](http://qunitjs.com/) for unit tests. You can run entire test suite like so (from within Fabric's root directory):
 
 ```sh
 > npm test
