@@ -6,7 +6,8 @@
 - Color animation
 - Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
-- Fix all bugs in the issue tracker
+- Fix all bugs in the issue tracker :)
+- Global canvas zooming
 
 Completed:
 
