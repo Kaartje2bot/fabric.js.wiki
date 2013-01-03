@@ -1,0 +1,3 @@
+- Images can not be resized/moved/scaled (bug in excanvas?)
+- Image filters don't work (no getImageData/toDataURL)
+- Flickering during free drawing and text moving
