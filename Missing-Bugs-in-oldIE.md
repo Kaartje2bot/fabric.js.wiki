@@ -1,3 +1,4 @@
 - Images can not be resized/moved/scaled (bug in excanvas?)
 - Image filters don't work (no support for getImageData/toDataURL in excanvas)
 - Flickering during free drawing and text moving
+- Gradients are not rendered
