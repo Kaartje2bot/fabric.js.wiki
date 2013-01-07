@@ -15,3 +15,4 @@ Welcome to the fabric.js wiki!
 * [[Roadmap, TODO]]
 * [[Fabric gotchas]]
 * [[Focus on speed]]
+* [[Fabric limitations in oldIE]]
