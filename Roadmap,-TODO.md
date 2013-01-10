@@ -1,4 +1,3 @@
-- [ ] Support multitouch gestures
 - [ ] Support curved text
 - [ ] Per-character text selection
 - [ ] Support SVG patterns
@@ -11,16 +10,17 @@
 
 Completed:
 
+- [x ] Support multitouch gestures
 - [x] "text-align: justify" for text
 - [x] Make origin of transformation dynamic (not always centered)
 - [x] Animate multiple properties
 - [x] Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
 - [x] Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
 - [x] Option to enter mode when rotation and resizing don't happen at the same time
-- <del>Support Node 0.6x</del>
-- <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
-- <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
-- <del>SVG export</del>
-- <del>Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)</del>
-- <del>Support generic object groups (currently only one group — active selection — can exist on canvas)</del>
-- <del>object.on, object.off</del>
+- [x] Support Node 0.6x
+- [x] Separate object control from rendering (e.g. to render statically, without including "controls" module)
+- [x] Support "static" fabric instance (without events; maybe move dynamic interactions into a module)
+- [x] SVG export
+- [x] Move `straighten`/`fxStraighten` out of `fabric.Object` into optional module (rarely used)
+- [x] Support generic object groups (currently only one group — active selection — can exist on canvas)
+- [x] object.on, object.off
