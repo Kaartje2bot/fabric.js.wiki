@@ -11,12 +11,12 @@
 
 Completed:
 
-- [x] <del>"text-align: justify" for text</del>
-- <del>Make origin of transformation dynamic (not always centered)</del>
-- <del>Animate multiple properties</del>
-- <del>Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))</del>
-- <del>Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)</del>
-- <del>Option to enter mode when rotation and resizing don't happen at the same time</del>
+- [x] "text-align: justify" for text
+- [x] Make origin of transformation dynamic (not always centered)
+- [x] Animate multiple properties
+- [x] Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
+- [x] Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
+- [x] Option to enter mode when rotation and resizing don't happen at the same time
 - <del>Support Node 0.6x</del>
 - <del>Separate object control from rendering (e.g. to render statically, without including "controls" module)</del>
 - <del>Support "static" fabric instance (without events; maybe move dynamic interactions into a module)</del>
