@@ -1,17 +1,17 @@
-- Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
-- Support curved text
-- Per-character text selection
-- Support SVG patterns
-- Clip canvas to fabric shape
-- Color animation
-- Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
-- Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
-- Fix all bugs in the issue tracker :)
-- Global canvas zooming
+- [ ] Support multitouch gestures (scale/rotate with 2 fingers; moving multiple object simultaneously; perhaps using [hammer.js](https://github.com/eightmedia/hammer.js))
+- [ ] Support curved text
+- [ ] Per-character text selection
+- [ ] Support SVG patterns
+- [ ] Clip canvas to fabric shape
+- [ ] Color animation
+- [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
+- [ ] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
+- [ ] Fix all bugs in the issue tracker :)
+- [ ] Global canvas zooming
 
 Completed:
 
-- <del>"text-align: justify" for text</del>
+- [x] <del>"text-align: justify" for text</del>
 - <del>Make origin of transformation dynamic (not always centered)</del>
 - <del>Animate multiple properties</del>
 - <del>Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))</del>
