@@ -8,6 +8,9 @@
 - [ ] Fix all bugs in the issue tracker :)
 - [ ] Global canvas zooming
 - [ ] getBoundingRect
+
+Completed:
+
 - [x] Support multitouch gestures
 - [x] "text-align: justify" for text
 - [x] Make origin of transformation dynamic (not always centered)
