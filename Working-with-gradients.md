@@ -13,7 +13,7 @@ var circle = new fabric.Circle({
   radius: 50
 });
 
-circle.setGradientFill(canvas.getContext(), {
+circle.setGradientFill({
   x1: 0,
   y1: 0,
   x2: 0,
@@ -30,7 +30,7 @@ Notice how the gradient is defined by its top boundary (`x1`, `y1`), bottom boun
 Here's an example of left-to-right, red-blue gradient:
 
 ```javascript
-circle.setGradientFill(canvas.getContext(), { 
+circle.setGradientFill({ 
   x1: 0,
   y1: circle.height / 2,
   x2: circle.width,
@@ -45,7 +45,7 @@ circle.setGradientFill(canvas.getContext(), {
 And this is 5-stops rainbow gradient:
 
 ```javascript
-circle.setGradientFill(canvas.getContext(), { 
+circle.setGradientFill({ 
   x1: 0,
   y1: circle.height / 2,
   x2: circle.width,
