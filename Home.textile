@@ -5,7 +5,7 @@ Welcome to the fabric.js wiki!
 * [[When to use Fabric]]
 * [[FAQ]]
 * [[How to contribute to Fabric]]
-* [[How to render text]]
+* [[How to render text with Cufon (deprecated)]]
 * [[How fabric canvas layering works]]
 * [[Working with events]]
 * [[Working with gradients]]
