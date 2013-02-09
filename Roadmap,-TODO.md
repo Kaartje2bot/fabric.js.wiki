@@ -7,10 +7,10 @@
 - [ ] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [ ] Fix all bugs in the issue tracker :)
 - [ ] Global canvas zooming
-- [ ] getBoundingRect
 
 Completed:
 
+- [x] getBoundingRect
 - [x] Support multitouch gestures
 - [x] "text-align: justify" for text
 - [x] Make origin of transformation dynamic (not always centered)
