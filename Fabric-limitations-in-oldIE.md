@@ -1,4 +1,5 @@
 - Images can not be resized/moved/scaled (bug in excanvas?)
 - Image filters don't work (no support for getImageData/toDataURL in excanvas)
+- Shadows don't work ([no support for shadowColor/shadowBlur in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=99))
 - Flickering during free drawing and text moving
 - Gradients are not rendered
