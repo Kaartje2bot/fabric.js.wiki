@@ -21,4 +21,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Weekend Project** — [Custom T-Shirts](http://tshirts.imomin.com/)
 * **Printing documents editor** - [Create your own calendar](http://www.tlac-sevt.sk/nastenne-kalendare) (Click the biggest blue button on page to get to the editor)
 * **Wallsticker designer** — [my-wallsticker.de](http://www.my-wallsticker.de/index.php?cl=designer&html5=1&text=fabricjs)
-* **TrendyCovers.com** - [Facebook cover creator](http://www.trendycovers.com/create/)
+* **TrendyCovers.com** - [Create Facebook Covers](http://www.trendycovers.com/create/)
