@@ -1,16 +1,16 @@
 - [ ] Support curved text
 - [ ] Per-character text selection
-- [ ] Support SVG patterns
 - [ ] Clip canvas to fabric shape
 - [ ] Color animation
 - [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [ ] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
-- [ ] Fix all bugs in the issue tracker :)
 - [ ] Global canvas zooming
 - [ ] Correct path bounding box
+- [ ] Fix all bugs in the issue tracker :)
 
 Completed:
 
+- [x] Support SVG patterns
 - [x] getBoundingRect
 - [x] Support multitouch gestures
 - [x] "text-align: justify" for text
