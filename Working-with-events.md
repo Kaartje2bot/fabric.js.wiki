@@ -16,6 +16,7 @@ The list of currently-existing events is as follows:
 
 - mouse:down — fired when mousedown event occurred on canvas
 - mouse:up — fired when mouseup event occurred on canvas
+- mouse:moved — fired when the mouse is moving over the canvas
 
 **Object related**
 
