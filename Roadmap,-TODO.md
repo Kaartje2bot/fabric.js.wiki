@@ -6,7 +6,7 @@
 - [ ] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [ ] Global canvas zooming
 - [ ] Correct path bounding box
-- [ ] Add WebGL renderer
+- [ ] WebGL renderer
 - [ ] Fix all bugs in the issue tracker :)
 
 Completed:
