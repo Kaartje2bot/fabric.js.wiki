@@ -52,7 +52,7 @@ function capitalize(string) {
 1. [Install Node.js](https://github.com/joyent/node/wiki/Installation)
 2. Build distribution file
 ```sh
-node build.js
+node build.js modules=ALL exclude=gestures
 ```
 
 ## Testing fabric
