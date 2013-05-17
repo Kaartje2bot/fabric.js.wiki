@@ -1,6 +1,7 @@
 ## Filing bugs
 
 If you think you found a bug in Fabric, please [create a jsfiddle](http://jsfiddle.net) with a minimal test case, demonstrating the bug.
+In jsfiddle please link to the latest version of [Fabric](https://rawgithub.com/kangax/fabric.js/master/dist/all.js) - add the url to external resources (please use "rawgithub.com/" instead of "raw.github.com/". [Why?](https://rawgithub.com/)).
 You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) with the link to jsfiddle. If you're unsure about something, it's best to create a post on [Fabric's google group](groups.google.com/forum/?fromgroups#!forum/fabricjs) where someone might clarify some of the things.
 
 ## Patching a bug or adding feature
@@ -33,12 +34,11 @@ or just general notes:
 
 ## Documentation
 
-Fabric uses [JSDoc toolkit](https://code.google.com/p/jsdoc-toolkit/) for documentation. An example of documenting a method:
+Fabric uses [JSDoc 3](http://usejsdoc.org/) for documentation. An example of documenting a method:
 ```js
 /**
  * Capitalizes a string
  * @memberOf fabric.util.string
- * @method capitalize
  * @param {String} string String to capitalize
  * @return {String} Capitalized version of a string
  */
@@ -64,4 +64,4 @@ When fixing bugs or adding new features, it's highly advisable to add a correspo
 
 ## Adding documentation
 
-Fabric uses [JSDoc](http://code.google.com/p/jsdoc-toolkit/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
+Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
