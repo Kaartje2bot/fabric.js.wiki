@@ -8,6 +8,8 @@
 - [ ] Correct path bounding box
 - [ ] WebGL renderer
 - [ ] Fix all bugs in the issue tracker :)
+- [ ] Support for multiple layers (for performance)
+- [ ] Support for re-rendering only changed part of screen (for performance)
 
 Completed:
 
