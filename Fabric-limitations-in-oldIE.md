@@ -2,4 +2,5 @@
 - Image filters don't work ([no support for getImageData/toDataURL in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=41))
 - Shadows don't work ([no support for shadowColor/shadowBlur in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=99))
 - Gradients don't work ([bug in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=17))
+- Patterns don't work ([bug in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=107))
 - Flickering when moving text ([bug in excanvas](https://code.google.com/p/explorercanvas/issues/detail?id=6#c10))
