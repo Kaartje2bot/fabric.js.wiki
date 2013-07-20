@@ -16,3 +16,4 @@ Welcome to the fabric.js wiki!
 * [[Fabric gotchas]]
 * [[Focus on speed]]
 * [[Fabric limitations in oldIE]]
+* [[Fabric limitations in Node.js]]
