@@ -23,4 +23,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Wallsticker designer** — [my-wallsticker.de](http://www.my-wallsticker.de/index.php?cl=designer&html5=1&text=fabricjs)
 * **TrendyCovers.com** - [Create Facebook Covers](http://www.trendycovers.com/create/)
 * **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
-* **Tutorsbox** — [Online tutoring whiteboard](https://tutorsbox.com/en/)
+* **Tutorsbox.com** — [Online tutoring whiteboard](https://tutorsbox.com/en/)
