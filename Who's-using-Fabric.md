@@ -22,3 +22,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Printing documents editor** - [Create your own calendar](http://www.tlac-sevt.sk/nastenne-kalendare) (Click the biggest blue button on page to get to the editor)
 * **Wallsticker designer** — [my-wallsticker.de](http://www.my-wallsticker.de/index.php?cl=designer&html5=1&text=fabricjs)
 * **TrendyCovers.com** - [Create Facebook Covers](http://www.trendycovers.com/create/)
+* **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
