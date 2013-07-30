@@ -4,6 +4,7 @@
 - Finding and/or updating outdated [examples/demos](http://fabricjs.com/demos/) or [articles](http://fabricjs.com/articles)
 - Confirming/fixing bugs in [issue tracker](https://github.com/kangax/fabric.js/issues)
 - Answering on [google group](https://groups.google.com/forum/#!forum/fabricjs)
+- Answering on [Stackoverflow](http://stackoverflow.com/questions/tagged/fabricjs)
 - Spreading the <del>word</del> love (twitter, google+, blogs, forums, stackoverflow)
 - Designing Fabric [home page](http://fabricjs.com) or logo
 - Creating [demos/examples](http://fabricjs.com/demos)
