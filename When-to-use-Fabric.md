@@ -13,5 +13,5 @@ Things Fabric is **not so good** at:
 
 - Non-trivial collision detection (e.g. per-pixel or per-curve)
 - Non-trivial charts (nothing outside of the box, although possible to create chart abstractions)
-- Sprite-based animation (nothing outside of the box, although possible to create sprite abstractions)
-- 3D object transformations
+- Sprite-based animation (nothing outside of the box, although [possible to create sprite abstractions](http://fabricjs.com/solar-system/))
+- 3D object transformations (best to use 3d library like [three.js](http://threejs.org/))
