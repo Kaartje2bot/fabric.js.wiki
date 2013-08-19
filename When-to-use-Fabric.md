@@ -8,6 +8,7 @@ Things Fabric is **good** at:
 - Rendering SVG, or any of Fabric-supported content (simple shapes, vector shapes, images, text) on a server, via Node.js
 - Animating any of "simple shapes, vector shapes, images, text"
 - Grabbing objects via non-transparent content (not only through bounding box)
+- Free drawing (few brushes built-in and easy to define your own)
 
 Things Fabric is **not so good** at:
 
