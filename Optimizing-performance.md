@@ -1,5 +1,5 @@
 ### Canvas vs. StaticCanvas
-If you don't need Fabric interactivity (selecting/moving/scaling/rotating objects), the simplest thing you can do to improve performance is to use **`fabric.StaticCanvas`** instead of `fabric.Canvas`.
+If you don't need Fabric interactivity (selecting/moving/scaling/rotating objects), the simplest thing you can do to improve performance is to use `fabric.StaticCanvas` instead of `fabric.Canvas`.
 
 ### object.selectable=false
 
