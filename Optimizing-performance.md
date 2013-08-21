@@ -9,6 +9,10 @@ If you don't need object to be selectable, setting "selectable" to `false` will 
 
 If you do need objects to be selectable, but don't need controls and/or borders, setting these properties to `false` will improve performance as well.
 
+### object.hasRotatingPoint = false
+
+If you don't need to be able to rotate an object, setting this property to `false` will skip rendering of corresponding control and improve performance
+
 ### canvas.selection = false
 
 Another option — if you don't need selection — is to disable it per entire canvas. This will improve performance.
