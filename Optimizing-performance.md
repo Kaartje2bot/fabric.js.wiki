@@ -11,7 +11,7 @@ If you do need objects to be selectable, but don't need controls and/or borders,
 
 ### canvas.selection = false
 
-Another option if you don't need selection, is to disable it per entire canvas. This will improve performance.
+Another option — if you don't need selection — is to disable it per entire canvas. This will improve performance.
 
 ### fabric.Canvas#skipTargetFind for better mouse movement
 
