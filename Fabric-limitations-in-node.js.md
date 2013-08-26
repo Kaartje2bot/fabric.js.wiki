@@ -1,1 +1,2 @@
 - Shadows don't work on images (due to [node-canvas limitation](https://github.com/LearnBoost/node-canvas/issues/133))
+- Certain characters are not rendered properly (due to [node-canvas limitation](https://github.com/LearnBoost/node-canvas/issues/266))
