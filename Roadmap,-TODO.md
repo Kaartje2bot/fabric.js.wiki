@@ -2,7 +2,6 @@
 - [ ] Per-character text selection
 - [ ] Color animation
 - [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
-- [ ] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [ ] Global canvas zooming
 - [ ] Correct path bounding box
 - [ ] WebGL renderer
@@ -14,6 +13,7 @@
 
 Completed:
 
+- [x] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [x] Clip canvas to fabric shape
 - [x] Support SVG patterns
 - [x] getBoundingRect
