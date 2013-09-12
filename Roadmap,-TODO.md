@@ -1,4 +1,4 @@
-- [ ] Support curved text
+- [ ] Curved text
 - [ ] Per-character text selection
 - [ ] Color animation
 - [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
