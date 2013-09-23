@@ -1,6 +1,8 @@
 1. Don't forget to pull latest changes
    > git pull --rebase
 
+1. Update README
+
 1. Bump version, build distribition files, push to github
 
 1. Tag new version
