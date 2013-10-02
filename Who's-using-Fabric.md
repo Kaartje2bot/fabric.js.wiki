@@ -25,3 +25,4 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **Tutorsbox.com** — [Online tutoring whiteboard](https://tutorsbox.com/en/)
 * **Dribble9.com** — [Soccer Formation Board](http://www.dribble9.com/formation-board/)
+* **Personalwine** — [Create custom labels and engravings for wine](http://www.personalwine.com/)
