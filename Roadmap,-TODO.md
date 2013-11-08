@@ -1,13 +1,13 @@
 - [ ] Curved text
-- [ ] Color animation
+- [ ] Text word-spacing, letter-spacing
 - [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [ ] Global canvas zooming
-- [ ] Correct path bounding box
 - [ ] WebGL renderer
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of screen (for performance)
-- [ ] Text word-spacing, letter-spacing
 - [ ] Object skewing
+- [ ] Color animation
+- [ ] Correct path bounding box
 
 Completed:
 
