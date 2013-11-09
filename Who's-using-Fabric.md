@@ -1,11 +1,12 @@
-This is a list of sites using Fabric.js as well as user-submitted examples. Feel free to add your own!
+This is a list of sites/apps/games using Fabric.js as well as user-submitted examples.
+
+Feel free to add your own!
 
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
 * **ep4f.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
 * **Montage Maker** — [Create image montage](http://montage-maker.appspot.com)
 * **Mustachified.com** — [Add mustache, hat, glasses to your photos](http://mustachified.com)
-* **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
 * **scroll kit** - [Create knockout standalone webpages](http://scrollkit.com/)
 * **bubble ideas** - [Private executive network](http://bubbleideas.com/)
 * **easel.ly** — [Create infographics online](http://easel.ly)
@@ -15,16 +16,20 @@ This is a list of sites using Fabric.js as well as user-submitted examples. Feel
 * **Lunionfaitlafonte.be** - [the site of the creation of a extraordinary collective typography](http://www.lunionfaitlafonte.be)
 * **Meme Captain** - [meme generator](http://memecaptain.com/)
 * **Cover Designer** - [Create a cover for your Facebook timeline](http://fbcover-designer.com)
-* **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
 * **Egyptian Sarcasm Society** - [Editor for creating rage comics and memes](http://www.ess.mx/builder/)
 * **Cupcake Wrapper Creator** - [Make Custom Printable Cupcake Wrappers](http://www.makecupcakewrappers.com/Custom/Design)
 * **Weekend Project** — [Custom T-Shirts](http://tshirts.imomin.com/)
 * **Printing documents editor** - [Create your own calendar](http://www.tlac-sevt.sk/nastenne-kalendare) (Click the biggest blue button on page to get to the editor)
 * **Wallsticker designer** — [my-wallsticker.de](http://www.my-wallsticker.de/index.php?cl=designer&html5=1&text=fabricjs)
 * **TrendyCovers.com** - [Create Facebook Covers](http://www.trendycovers.com/create/)
-* **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **Tutorsbox.com** — [Online tutoring whiteboard](https://tutorsbox.com/en/)
 * **Dribble9.com** — [Soccer Formation Board](http://www.dribble9.com/formation-board/)
 * **Personalwine** — [Create custom labels and engravings for wine](http://www.personalwine.com/)
 * **WebAppFind** - [Open web apps with desktop file content (demos a PNG local file editor)](https://github.com/brettz9/webappfind)
+
+### Games
+
+* **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
+* **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
+* **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **ChromaPop** — [ChromaPop game made with Fabric](http://jonathanzong.com/chromapop/)
