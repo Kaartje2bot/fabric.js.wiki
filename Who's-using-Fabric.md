@@ -2,6 +2,8 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 
 Feel free to add your own!
 
+### Sites/apps
+
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
 * **ep4f.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
