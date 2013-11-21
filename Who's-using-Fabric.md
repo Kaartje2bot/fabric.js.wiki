@@ -6,6 +6,7 @@ Feel free to add your own!
 
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
+* **digitalsignage.com** — [World's most popular Free Digital Signage service] http://digitalsignage.com)
 * **ep4f.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
 * **Montage Maker** — [Create image montage](http://montage-maker.appspot.com)
 * **Mustachified.com** — [Add mustache, hat, glasses to your photos](http://mustachified.com)
