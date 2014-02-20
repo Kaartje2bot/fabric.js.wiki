@@ -1,6 +1,6 @@
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
-- [ ] Stamp tool [like here](http://sketchpad.io/sketch/?src=mudcube/1)
+- [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [ ] Global canvas zooming
 - [ ] WebGL renderer
 - [ ] Support for multiple layers (for performance)
