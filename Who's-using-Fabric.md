@@ -5,6 +5,7 @@ Feel free to add your own!
 ### Sites/apps
 
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
+* **funeralinnovations.com & memoriallabs.com** - [Create beautiful memorial stones through Memorial Lab's Monument Designer](http://funeralinnovations.com/designer/?demo=1)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
 * **digitalsignage.com** — [World's most popular Free Digital Signage service] http://digitalsignage.com)
 * **ep4f.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
