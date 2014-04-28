@@ -8,9 +8,6 @@
 - [ ] Object skewing
 - [ ] Color animation
 - [ ] Correct path bounding box
-
-Completed:
-
 - [x] Per-character text selection
 - [x] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [x] Clip canvas to fabric shape
