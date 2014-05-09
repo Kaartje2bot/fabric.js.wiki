@@ -47,7 +47,7 @@ Some of the most notable group methods are:
 `contains` — returns true if an object is contained within a group<br>
 `item` — returns object at a specified index in a group<br>
 `forEachObject` — invokes callback for each object in a group<br>
-`add` — adds object to a group
+`add` — adds object to a group<br>
 `remove` — removes object from a group
 
 You can add/remove objects from group in 2 ways — with update of group dimensions/position and without.
