@@ -1,13 +1,13 @@
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
-- [ ] Global canvas zooming
 - [ ] WebGL renderer
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of screen (for performance)
 - [ ] Object skewing
 - [ ] Color animation
 - [ ] Correct path bounding box
+- [x] Global canvas zooming
 - [x] Per-character text selection
 - [x] Paintbrush, streamer tools [like here](http://sketchpad.io/sketch/?src=mudcube/1)
 - [x] Clip canvas to fabric shape
