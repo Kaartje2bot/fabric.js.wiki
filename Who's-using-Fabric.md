@@ -30,7 +30,7 @@ Feel free to add your own!
 * **Dribble9.com** — [Soccer Formation Board](http://www.dribble9.com/formation-board/)
 * **Personalwine** — [Create custom labels and engravings for wine](http://www.personalwine.com/)
 * **WebAppFind** - [Open web apps with desktop file content (demos a PNG local file editor)](https://github.com/brettz9/webappfind)
-* **22Covers** - [Create awesome cover photo for your Facebook timeline](http://22covers.com)
+* **22Covers** - [Create awesome cover photo for your Facebook timeline](http://22covers.com/create)
 ### Games
 
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
