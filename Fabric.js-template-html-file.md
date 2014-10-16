@@ -3,7 +3,7 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <script src="https://raw.github.com/kangax/fabric.js/master/dist/all.js"></script>
+    <script src="https://rawgit.com/kangax/fabric.js/master/dist/all.js"></script>
   </head>
   <body>
     <canvas id="c" width="300" height="300" style="border:1px solid #ccc"></canvas>
