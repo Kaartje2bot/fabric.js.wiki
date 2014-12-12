@@ -1,3 +1,4 @@
+- [ ] Promises
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
