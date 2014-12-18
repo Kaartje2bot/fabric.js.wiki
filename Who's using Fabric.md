@@ -32,6 +32,7 @@ Feel free to add your own!
 * **Personalwine** — [Create custom labels and engravings for wine](http://www.personalwine.com/)
 * **WebAppFind** - [Open web apps with desktop file content (demos a PNG local file editor)](https://github.com/brettz9/webappfind)
 * **Supreme Golf** - [World's largest golf tee time source](https://supremegolf.com)
+* **designapp.io** - [High quality logo design and brand design solution.](https://designapp.io)
 
 ### Games
 
