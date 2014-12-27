@@ -40,3 +40,6 @@ Feel free to add your own!
 * **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
 * **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **ChromaPop** — [ChromaPop game made with Fabric](http://jonathanzong.com/chromapop/)
+
+### Demo
+* **Interactive Computer Vision Editor** - An open source [experimental JS editor](http://JSvisioneditor.appspot.com) which combines capabilities of FabricJS and implementations of various Computer Vision algorithms.
