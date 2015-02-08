@@ -1,10 +1,11 @@
+- [ ] [semver](http://semver.org/)
 - [ ] Promises
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [ ] WebGL renderer
 - [ ] Support for multiple layers (for performance)
-- [ ] Support for re-rendering only changed part of screen (for performance)
+- [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Object skewing
 - [ ] Color animation
 - [x] Correct path bounding box
@@ -16,11 +17,11 @@
 - [x] getBoundingRect
 - [x] Support multitouch gestures
 - [x] "text-align: justify" for text
-- [x] Make origin of transformation dynamic (not always centered)
+- [x] Make origin of a transformation dynamic (not always centered)
 - [x] Animate multiple properties
 - [x] Better SVG support (some of the current failures: [issue 165](https://github.com/kangax/fabric.js/issues/165))
 - [x] Make Cufon-based text rendering optional (rely on native `strokeText`/`fillText` instead)
-- [x] Option to enter mode when rotation and resizing don't happen at the same time
+- [x] Option to enter a mode when rotation and resizing don't happen at the same time
 - [x] Support Node 0.6x
 - [x] Separate object control from rendering (e.g. to render statically, without including "controls" module)
 - [x] Support "static" fabric instance (without events; maybe move dynamic interactions into a module)
