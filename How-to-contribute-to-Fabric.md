@@ -8,6 +8,14 @@ You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) w
 
 If you're definitely certain about a bug or feature, please open a pull request (see ["Using pull requests"](https://help.github.com/articles/using-pull-requests/)) with a fix/addition.
 
+### For any new features, please account for:
+
+1. JSON serialization
+1. SVG import
+1. SVG export
+
+For example, let's say you wish to add another property to fabric.Text. This means that this new property needs to be present in at least fabric.Text#toObject, fabric.Text#toJSON, and possibly in fabric.Text#toSVG, as well as fabric.Text.fromElement.
+
 ## Architecture and gotchas
 
 Before filing a bug or adding a patch, you might want to get familiar with Fabric's architecture:
