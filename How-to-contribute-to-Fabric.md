@@ -14,7 +14,7 @@ If you're definitely certain about a bug or feature, please open a pull request 
 1. SVG import
 1. SVG export
 
-For example, let's say you wish to add another property to fabric.Text. This means that this new property needs to be present in at least fabric.Text#toObject, fabric.Text#toJSON, and possibly in fabric.Text#toSVG, as well as fabric.Text.fromElement.
+For example, let's say you wish to add another property to fabric.Text. This means that this new property needs to be present in at least fabric.Text#toObject, fabric.Text#toJSON outputs, and possibly in fabric.Text#toSVG output, as well as be accounted for in fabric.Text.fromElement (if there's analogous SVG feature).
 
 ## Architecture and gotchas
 
