@@ -1,3 +1,4 @@
+### 1.5.1
 
 - Fix object rendering when selecting group
 
