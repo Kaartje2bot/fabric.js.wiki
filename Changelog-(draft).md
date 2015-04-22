@@ -5,5 +5,6 @@
 - Fix sorting of objects in activeGroup during rendering [#2130]. 
 - Make sure that 'object.canvas' property is always set if the object is directly or indirectly on canvas [#2141]
 - Fix _getTopLeftCoords function that was returning TopCenter [#2127]
+- Fix events not being fired after resize with pinch zoom [#510]
 
 ### 1.5
