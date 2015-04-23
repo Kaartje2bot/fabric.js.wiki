@@ -6,5 +6,6 @@
 - Make sure that 'object.canvas' property is always set if the object is directly or indirectly on canvas [#2141]
 - Fix _getTopLeftCoords function that was returning TopCenter [#2127]
 - Fix events not being fired after resize with pinch zoom [#510]
+- Fix mouse:over, mouse:out events not receiving event object [#2146]
 
 ### 1.5
