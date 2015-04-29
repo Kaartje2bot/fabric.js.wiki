@@ -7,5 +7,6 @@
 - Fix _getTopLeftCoords function that was returning TopCenter [#2127]
 - Fix events not being fired after resize with pinch zoom [#510]
 - Fix mouse:over, mouse:out events not receiving event object [#2146]
+- Don't include elements from <metadata> during SVG parsing [#2160]
 
 ### 1.5
