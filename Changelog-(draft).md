@@ -9,5 +9,5 @@
 - Fix mouse:over, mouse:out events not receiving event object [#2146]
 - Don't include elements from `<metadata>` during SVG parsing [#2160]
 - Fix some iText new glitches and old bugs about style deleting and inserting, faster function for get2dCursorLocation [#2153]
-
+- Change bounding box calculation, made strokewidth always considered in dimensions. Switched group stroke default to 0 stroewidth. [#2155]
 ### 1.5
