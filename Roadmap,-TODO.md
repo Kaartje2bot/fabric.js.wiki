@@ -1,4 +1,3 @@
-- [ ] [semver](http://semver.org/)
 - [ ] Promises
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
@@ -8,6 +7,7 @@
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Object skewing
 - [ ] Color animation
+- [x] [semver](http://semver.org/)
 - [x] Correct path bounding box
 - [x] Global canvas zooming
 - [x] Per-character text selection
