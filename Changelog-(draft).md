@@ -15,6 +15,8 @@
 - Fix double application of filter upon image init [#2164]
 - Fix image.filter.Resize toObject and fromObject [#2164]
 - Fix strokeWidth calculation during resize operations [#2178]
-- Fix iText selection on upperCanvas to support transformMatrix [#2175]
+- Fix iText selection on upperCanvas to support transformMatrix [#2173]
 - Removed unnecessary calls to removeShadow and restoreGlobalCompositeOperation  [#2175]
+- Fix the offset for pattern and gradients filling and stroking in text [#2183]
+- Fix loading of stroke gradients from Object [#2182]
 ### 1.5
