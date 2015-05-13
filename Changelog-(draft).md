@@ -19,4 +19,6 @@
 - Removed unnecessary calls to removeShadow and restoreGlobalCompositeOperation  [#2175]
 - Fix the offset for pattern and gradients filling and stroking in text [#2183]
 - Fix loading of stroke gradients from Object [#2182]
+- Fix segmentation fault on node.js when image doesn't exist [#2193]
+
 ### 1.5
