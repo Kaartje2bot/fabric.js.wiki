@@ -20,5 +20,6 @@
 - Fix the offset for pattern and gradients filling and stroking in text [#2183]
 - Fix loading of stroke gradients from Object [#2182]
 - Fix segmentation fault on node.js when image doesn't exist [#2193]
+- Fix iText border selection when changing fontWeight [#2201]
 
 ### 1.5
