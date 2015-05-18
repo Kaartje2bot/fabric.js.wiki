@@ -21,5 +21,6 @@
 - Fix loading of stroke gradients from Object [#2182]
 - Fix segmentation fault on node.js when image doesn't exist [#2193]
 - Fix iText border selection when changing fontWeight [#2201]
+- Fix calculation of object dimensions for geometry functions translation and scaling. [#2206]
 
 ### 1.5
