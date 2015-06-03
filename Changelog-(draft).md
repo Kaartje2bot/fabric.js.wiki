@@ -23,5 +23,7 @@
 - Fix iText border selection when changing fontWeight [#2201]
 - Fix calculation of object dimensions for geometry functions translation and scaling. [#2206]
 - Fix iText cursor position on click at end of line [#2217]
+- Fix error on parsing style string with trailing spaces [#2256]
+- Fix delegated properties leaking on objects in a group when restoring from json [#2101]
 
 ### 1.5
