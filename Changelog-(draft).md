@@ -25,5 +25,5 @@
 - Fix iText cursor position on click at end of line [#2217]
 - Fix error on parsing style string with trailing spaces [#2256]
 - Fix delegated properties leaking on objects in a group when restoring from json [#2101]
-
+- Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269]
 ### 1.5
