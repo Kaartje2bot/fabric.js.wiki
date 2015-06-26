@@ -27,4 +27,5 @@
 - Fix delegated properties leaking on objects in a group when restoring from json [#2101]
 - Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269]
 - Fix mouse position when the canvas is in a complex style scrolling situation [#2128]
+- Fix parser regex for not parsing svg tags attribute [#2311]
 ### 1.5
