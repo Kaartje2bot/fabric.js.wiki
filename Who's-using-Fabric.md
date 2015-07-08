@@ -3,6 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/apps
+* **https://www.polymi.com ** - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * **http://thunderify.com/quick_flyer.php ** - [Flyer maker using fabric, kinetic libraries. 100s of templates] (http://thunderify.com)
 * **13thandmars.com** — [Nice Planet, Killer t-shirts - best crowdfunding t-shirts site](http://13thandmars.com/)
 * **productsdesignercanvas.com** — [HTML5 Online Product Designer Tool for Magento](http://productsdesignercanvas.com)
