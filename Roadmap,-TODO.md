@@ -6,7 +6,7 @@
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Object skewing
-- [ ] Color animation
+- [x] Color animation
 - [x] [semver](http://semver.org/)
 - [x] Correct path bounding box
 - [x] Global canvas zooming
