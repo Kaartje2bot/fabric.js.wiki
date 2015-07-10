@@ -1,11 +1,11 @@
 - [ ] Promises
-- [ ] Curved text
-- [ ] Text word-spacing, letter-spacing
-- [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
+- [ ] Object skewing
 - [ ] WebGL renderer
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
-- [ ] Object skewing
+- [ ] Curved text
+- [ ] Text word-spacing, letter-spacing
+- [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [x] Color animation
 - [x] [semver](http://semver.org/)
 - [x] Correct path bounding box
