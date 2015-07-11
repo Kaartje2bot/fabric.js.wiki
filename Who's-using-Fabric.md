@@ -45,5 +45,3 @@ Feel free to add your own!
 * **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **ChromaPop** — [ChromaPop game made with Fabric](http://jonathanzong.com/chromapop/)
 
-### Demo
-* **Interactive Computer Vision Editor** - An open source [experimental JS editor](http://JSvisioneditor.appspot.com) which combines capabilities of FabricJS and implementations of various Computer Vision algorithms.
