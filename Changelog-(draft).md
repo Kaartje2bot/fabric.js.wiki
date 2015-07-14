@@ -34,4 +34,5 @@
 - Fix itext paste function to check for source of copied text and strip carriage returns (\r)[#2336]
 - Fix pattern class serialize the source using toDataURL if available [#2335]
 - Fix imageSmoothingEnabled warning on chrome and reinit the property after setDimensions [#2337]
+
 ### 1.5
