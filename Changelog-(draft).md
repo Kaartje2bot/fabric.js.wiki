@@ -31,4 +31,6 @@
 - Add id attribute to standard attribute parsing from SVG elements [#2317]
 - Fix text decoration opacity [#2310]
 - Add simple color animation utility in /src/util/animate_color.js [#2328]
+- Fix itext paste function to check for source of copied text and strip carriage returns (\r)[#2336]
+- Fix pattern class serialize the source using toDataURL if available [#2335]
 ### 1.5
