@@ -28,4 +28,7 @@
 - Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269]
 - Fix mouse position when the canvas is in a complex style scrolling situation [#2128]
 - Fix parser regex for not parsing svg tags attribute [#2311]
+- Add id attribute to standard attribute parsing from SVG elements [#2317]
+- Fix text decoration opacity [#2310]
+- Add simple color animation utility in /src/util/animate_color.js [#2328]
 ### 1.5
