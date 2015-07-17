@@ -36,4 +36,6 @@
 - Fix imageSmoothingEnabled warning on chrome and reinit the property after setDimensions [#2337]
 - Add ability to parse path elements with no path specified. [#2344]
 - Fix shiftClick with activeGroup in case of normal and scaled groups [#2342]
+- Add support for colors in shadow svg export [#2349]
+- Add support for inner viewBoxes in svg parsing [#2345]
 ### 1.5
