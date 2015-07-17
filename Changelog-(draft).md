@@ -38,4 +38,5 @@
 - Fix shiftClick with activeGroup in case of normal and scaled groups [#2342]
 - Add support for colors in shadow svg export [#2349]
 - Add support for inner viewBoxes in svg parsing [#2345]
+- Fix BoundingBox calculation for pathGroups that have inner transformMatrix [#2348]
 ### 1.5
