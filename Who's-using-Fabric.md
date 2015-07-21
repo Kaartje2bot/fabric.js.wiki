@@ -46,4 +46,4 @@ Feel free to add your own!
 * **ChromaPop** — [ChromaPop game made with Fabric](http://jonathanzong.com/chromapop/)
 
 ### Demo
-* **Image Segmentation / Background Removal** [Segmentation Engine](http://segmentation.akshaybhat.com) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
+* **Image Segmentation / Background Removal** [Image Eraser](http://www.eraseimage.com/) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
