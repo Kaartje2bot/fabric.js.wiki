@@ -2,10 +2,10 @@
 
 - Fix rendering of activeGroup objects while preserveObjectStacking is active. [ regression from #2083 ]
 - Fix `fabric.Path` initialize with user options [#2117](https://github.com/kangax/fabric.js/pull/2117)
-- Fix sorting of objects in activeGroup during rendering [#2130]. 
-- Make sure that 'object.canvas' property is always set if the object is directly or indirectly on canvas [#2141]
-- Fix _getTopLeftCoords function that was returning TopCenter [#2127]
-- Fix events not being fired after resize with pinch zoom [#510]
+- Fix sorting of objects in activeGroup during rendering [#2130](https://github.com/kangax/fabric.js/pull/2130). 
+- Make sure that 'object.canvas' property is always set if the object is directly or indirectly on canvas [#2141](https://github.com/kangax/fabric.js/pull/2141)
+- Fix _getTopLeftCoords function that was returning TopCenter [#2127](https://github.com/kangax/fabric.js/pull/2127)
+- Fix events not being fired after resize with pinch zoom [#510](https://github.com/kangax/fabric.js/pull/510)
 - Fix mouse:over, mouse:out events not receiving event object [#2146]
 - Don't include elements from `<metadata>` during SVG parsing [#2160]
 - Fix some iText new glitches and old bugs about style deleting and inserting, faster function for get2dCursorLocation [#2153]
