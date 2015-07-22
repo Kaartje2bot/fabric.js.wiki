@@ -41,4 +41,6 @@
 - Fix BoundingBox calculation for pathGroups that have inner transformMatrix [#2348]
 - Fix export toObject to include transformMatrix property [#2350]
 - Fix textbox class to supporto toSVG() and newest style fixes [#2347]
+- Fix regression on text ( textDecoration and textlinebackground ) [#2354]
+- Add support for multi keys chars using onInput event [#2352]
 ### 1.5
