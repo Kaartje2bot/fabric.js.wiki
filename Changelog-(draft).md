@@ -43,6 +43,9 @@
 - Fix textbox class to supporto toSVG() and newest style fixes [#2347]
 - Fix regression on text ( textDecoration and textlinebackground ) [#2354]
 - Add support for multi keys chars using onInput event [#2352]
-
+- Fix iText and textbox entering in edit mode if clicked on a corner [#2393]
+- Fix iText styles error when in justify align [#2370]
+- Add support for shadow export in svg for groups, pathgroups and images. [#2364]
+- Add rendering shadows for groups [#2364]
 
 ### 1.5
