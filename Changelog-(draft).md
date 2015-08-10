@@ -47,5 +47,6 @@
 - Fix iText styles error when in justify align [#2370]
 - Add support for shadow export in svg for groups, pathgroups and images. [#2364]
 - Add rendering shadows for groups [#2364]
-
+- Add support for parsing nested SVGs  x and y attributes [#2399]
+- Add support for gradientTransform in setGradient(fill or stroke) [#2401]
 ### 1.5
