@@ -41,12 +41,14 @@
 - Fix BoundingBox calculation for pathGroups that have inner transformMatrix [#2348]
 - Fix export toObject to include transformMatrix property [#2350]
 - Fix textbox class to supporto toSVG() and newest style fixes [#2347]
-- Fix regression on text ( textDecoration and textlinebackground ) [#2354]
-- Add support for multi keys chars using onInput event [#2352]
-- Fix iText and textbox entering in edit mode if clicked on a corner [#2393]
-- Fix iText styles error when in justify align [#2370]
+(https://github.com/kangax/fabric.js/pull/2347)
+- Fix regression on text ( textDecoration and textlinebackground ) [#2354](https://github.com/kangax/fabric.js/pull/2354)
+- Add support for multi keys chars using onInput event [#2352](https://github.com/kangax/fabric.js/pull/2352)
+- Fix iText and textbox entering in edit mode if clicked on a corner [#2393](https://github.com/kangax/fabric.js/pull/2393)
+- Fix iText styles error when in justify align [#2370](https://github.com/kangax/fabric.js/pull/2370)
 - Add support for shadow export in svg for groups, pathgroups and images. [#2364]
-- Add rendering shadows for groups [#2364]
-- Add support for parsing nested SVGs  x and y attributes [#2399]
-- Add support for gradientTransform in setGradient(fill or stroke) [#2401]
+- Add rendering shadows for groups [#2364](https://github.com/kangax/fabric.js/pull/2364)
+- Add support for parsing nested SVGs  x and y attributes [#2399](https://github.com/kangax/fabric.js/pull/2399)
+- Add support for gradientTransform in setGradient(fill or stroke) [#2401](https://github.com/kangax/fabric.js/pull/2401)
+- Fix Error in svg parsed that was stopping on gradient color-stop missing stop attribute [#2414](https://github.com/kangax/fabric.js/pull/2414)
 ### 1.5
