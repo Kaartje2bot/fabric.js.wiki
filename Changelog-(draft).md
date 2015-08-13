@@ -26,20 +26,20 @@
 - Fix error on parsing style string with trailing spaces [#2256]
 - Fix delegated properties leaking on objects in a group when restoring from json [#2101]
 - Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269]
-- Fix mouse position when the canvas is in a complex style scrolling situation [#2128]
-- Fix parser regex for not parsing svg tags attribute [#2311]
-- Add id attribute to standard attribute parsing from SVG elements [#2317]
-- Fix text decoration opacity [#2310]
-- Add simple color animation utility in /src/util/animate_color.js [#2328]
-- Fix itext paste function to check for source of copied text and strip carriage returns (\r)[#2336]
-- Fix pattern class serialize the source using toDataURL if available [#2335]
-- Fix imageSmoothingEnabled warning on chrome and reinit the property after setDimensions [#2337]
-- Add ability to parse path elements with no path specified. [#2344]
-- Fix shiftClick with activeGroup in case of normal and scaled groups [#2342]
-- Add support for colors in shadow svg export [#2349]
-- Add support for inner viewBoxes in svg parsing [#2345]
-- Fix BoundingBox calculation for pathGroups that have inner transformMatrix [#2348]
-- Fix export toObject to include transformMatrix property [#2350]
+- Fix mouse position when the canvas is in a complex style scrolling situation [#2128](https://github.com/kangax/fabric.js/pull/2128)
+- Fix parser regex for not parsing svg tags attribute [#2311](https://github.com/kangax/fabric.js/pull/2311)
+- Add id attribute to standard attribute parsing from SVG elements [#2317](https://github.com/kangax/fabric.js/pull/2317)
+- Fix text decoration opacity [#2310](https://github.com/kangax/fabric.js/pull/2310)
+- Add simple color animation utility in /src/util/animate_color.js [#2328](https://github.com/kangax/fabric.js/pull/2328)
+- Fix itext paste function to check for source of copied text and strip carriage returns (\r)[#2336](https://github.com/kangax/fabric.js/pull/2336)
+- Fix pattern class serialize the source using toDataURL if available [#2335](https://github.com/kangax/fabric.js/pull/2335)
+- Fix imageSmoothingEnabled warning on chrome and reinit the property after setDimensions [#2337](https://github.com/kangax/fabric.js/pull/2337)
+- Add ability to parse path elements with no path specified. [#2344](https://github.com/kangax/fabric.js/pull/2344)
+- Fix shiftClick with activeGroup in case of normal and scaled groups [#2342](https://github.com/kangax/fabric.js/pull/2342)
+- Add support for colors in shadow svg export [#2349](https://github.com/kangax/fabric.js/pull/2349)
+- Add support for inner viewBoxes in svg parsing [#2345](https://github.com/kangax/fabric.js/pull/2345)
+- Fix BoundingBox calculation for pathGroups that have inner transformMatrix [#2348](https://github.com/kangax/fabric.js/pull/2348)
+- Fix export toObject to include transformMatrix property [#2350](https://github.com/kangax/fabric.js/pull/2350)
 - Fix textbox class to supporto toSVG() and newest style fixes [#2347]
 (https://github.com/kangax/fabric.js/pull/2347)
 - Fix regression on text ( textDecoration and textlinebackground ) [#2354](https://github.com/kangax/fabric.js/pull/2354)
@@ -51,6 +51,6 @@
 - Add support for parsing nested SVGs  x and y attributes [#2399](https://github.com/kangax/fabric.js/pull/2399)
 - Add support for gradientTransform in setGradient(fill or stroke) [#2401](https://github.com/kangax/fabric.js/pull/2401)
 - Fix Error in svg parsed that was stopping on gradient color-stop missing stop attribute [#2414](https://github.com/kangax/fabric.js/pull/2414)
-
+- toObject method return copied arrays for array like properties [#2407](https://github.com/kangax/fabric.js/pull/2407)
 
 ### 1.5.0
