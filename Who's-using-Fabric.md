@@ -12,7 +12,7 @@ Feel free to add your own!
 * **memoriallabs.com** - [Create beautiful memorial stones through Memorial Lab's Monument Designer](http://demo.memoriallabs.com)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
 * **digitalsignage.com** — [World's most popular Free Digital Signage service] http://digitalsignage.com)
-* **ep4f.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
+* **editphotosforfree.com** — [Online Photo Collage, Photo Effects and Face Fun App](http://editphotosforfree.com)
 * **Montage Maker** — [Create image montage](http://montage-maker.appspot.com)
 * **Mustachified.com** — [Add mustache, hat, glasses to your photos](http://mustachified.com)
 * **scroll kit** - [Create knockout standalone webpages](http://scrollkit.com/)
