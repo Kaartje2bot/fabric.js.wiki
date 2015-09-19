@@ -58,5 +58,6 @@
 - Fix check for object.selectable in findTarget[#2466](https://github.com/kangax/fabric.js/pull/2466)
 - Fix After rendering a gesture set originX/Y to its original value[#2479](https://github.com/kangax/fabric.js/pull/2479)
 - Add support for skewing objects using shift and m-controls in interactive mode, and using object.skewX/Y [#2482](https://github.com/kangax/fabric.js/pull/2482)
+- Fix gradientTransform not exported in gradient toObject [#2486](https://github.com/kangax/fabric.js/pull/2486)
 
 ### 1.5.0
