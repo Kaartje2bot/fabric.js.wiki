@@ -20,12 +20,12 @@
 - Fix the offset for pattern and gradients filling and stroking in text [#2183]
 - Fix loading of stroke gradients from Object [#2182]
 - Fix segmentation fault on node.js when image doesn't exist [#2193]
-- Fix iText border selection when changing fontWeight [#2201]
-- Fix calculation of object dimensions for geometry functions translation and scaling. [#2206]
-- Fix iText cursor position on click at end of line [#2217]
-- Fix error on parsing style string with trailing spaces [#2256]
-- Fix delegated properties leaking on objects in a group when restoring from json [#2101]
-- Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269]
+- Fix iText border selection when changing fontWeight [#2201](https://github.com/kangax/fabric.js/pull/2201)
+- Fix calculation of object dimensions for geometry functions translation and scaling. [#2206](https://github.com/kangax/fabric.js/pull/2206)
+- Fix iText cursor position on click at end of line [#2217](https://github.com/kangax/fabric.js/pull/2217)
+- Fix error on parsing style string with trailing spaces [#2256](https://github.com/kangax/fabric.js/pull/2256)
+- Fix delegated properties leaking on objects in a group when restoring from json [#2101](https://github.com/kangax/fabric.js/pull/2101)
+- Fix cursor click position in rotated i-Text when origins different from TOPLEFT. [#2269](https://github.com/kangax/fabric.js/pull/2269)
 - Fix mouse position when the canvas is in a complex style scrolling situation [#2128](https://github.com/kangax/fabric.js/pull/2128)
 - Fix parser regex for not parsing svg tags attribute [#2311](https://github.com/kangax/fabric.js/pull/2311)
 - Add id attribute to standard attribute parsing from SVG elements [#2317](https://github.com/kangax/fabric.js/pull/2317)
@@ -61,5 +61,7 @@
 - Fix gradientTransform not exported in gradient toObject [#2486](https://github.com/kangax/fabric.js/pull/2486)
 - Fix object.toDataUrl with multiplier [#2487](https://github.com/kangax/fabric.js/pull/2487)
 BACK INCOMPATIBILITY: removed 'allOnTop' parameter from fabric.StaticCanvas.renderAll.
-
+- Fix mask filter, mask image is now streched on all image [#2543](https://github.com/kangax/fabric.js/pull/2487)
+- Fix text onInput event to behave correctly if some text is selected [#2501](https://github.com/kangax/fabric.js/pull/2502)
+- Fix object with selectable = false could be selected with shift click [#2503](https://github.com/kangax/fabric.js/pull/2503)
 ### 1.5.0
