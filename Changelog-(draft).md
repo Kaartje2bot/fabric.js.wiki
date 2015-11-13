@@ -6,20 +6,20 @@
 - Make sure that 'object.canvas' property is always set if the object is directly or indirectly on canvas [#2141](https://github.com/kangax/fabric.js/pull/2141)
 - Fix _getTopLeftCoords function that was returning TopCenter [#2127](https://github.com/kangax/fabric.js/pull/2127)
 - Fix events not being fired after resize with pinch zoom [#510](https://github.com/kangax/fabric.js/pull/510)
-- Fix mouse:over, mouse:out events not receiving event object [#2146]
-- Don't include elements from `<metadata>` during SVG parsing [#2160]
-- Fix some iText new glitches and old bugs about style deleting and inserting, faster function for get2dCursorLocation [#2153]
-- Change bounding box calculation, made strokewidth always considered in dimensions. Switched group stroke default to 0 strokewidth. [#2155]
-- Fix scaling function for object with strokewidth [#2178]
-- Fix image fromObject restoring resizeFilter [#2164]
-- Fix double application of filter upon image init [#2164]
-- Fix image.filter.Resize toObject and fromObject [#2164]
-- Fix strokeWidth calculation during resize operations [#2178]
-- Fix iText selection on upperCanvas to support transformMatrix [#2173]
-- Removed unnecessary calls to removeShadow and restoreGlobalCompositeOperation  [#2175]
-- Fix the offset for pattern and gradients filling and stroking in text [#2183]
-- Fix loading of stroke gradients from Object [#2182]
-- Fix segmentation fault on node.js when image doesn't exist [#2193]
+- Fix mouse:over, mouse:out events not receiving event object [#2146](https://github.com/kangax/fabric.js/pull/2146)
+- Don't include elements from `<metadata>` during SVG parsing [#2160](https://github.com/kangax/fabric.js/pull/2160)
+- Fix some iText new glitches and old bugs about style deleting and inserting, faster function for get2dCursorLocation [#2153](https://github.com/kangax/fabric.js/pull/2153)
+- Change bounding box calculation, made strokewidth always considered in dimensions. Switched group stroke default to 0 strokewidth. [#2155](https://github.com/kangax/fabric.js/pull/2155)
+- Fix scaling function for object with strokewidth [#2178](https://github.com/kangax/fabric.js/pull/2178)
+- Fix image fromObject restoring resizeFilter [#2164](https://github.com/kangax/fabric.js/pull/2164)
+- Fix double application of filter upon image init [#2164](https://github.com/kangax/fabric.js/pull/2164)
+- Fix image.filter.Resize toObject and fromObject [#2164](https://github.com/kangax/fabric.js/pull/2164)
+- Fix strokeWidth calculation during resize operations [#2178](https://github.com/kangax/fabric.js/pull/2178)
+- Fix iText selection on upperCanvas to support transformMatrix [#2173](https://github.com/kangax/fabric.js/pull/2173)
+- Removed unnecessary calls to removeShadow and restoreGlobalCompositeOperation  [#2175](https://github.com/kangax/fabric.js/pull/2175)
+- Fix the offset for pattern and gradients filling and stroking in text [#2183](https://github.com/kangax/fabric.js/pull/2183)
+- Fix loading of stroke gradients from Object [#2182](https://github.com/kangax/fabric.js/pull/2182)
+- Fix segmentation fault on node.js when image doesn't exist [#2193](https://github.com/kangax/fabric.js/pull/2193)
 - Fix iText border selection when changing fontWeight [#2201](https://github.com/kangax/fabric.js/pull/2201)
 - Fix calculation of object dimensions for geometry functions translation and scaling. [#2206](https://github.com/kangax/fabric.js/pull/2206)
 - Fix iText cursor position on click at end of line [#2217](https://github.com/kangax/fabric.js/pull/2217)
@@ -66,5 +66,6 @@ BACK INCOMPATIBILITY: removed 'allOnTop' parameter from fabric.StaticCanvas.rend
 - Fix object with selectable = false could be selected with shift click [#2503](https://github.com/kangax/fabric.js/pull/2503)
 - Fix for mask filter when bigger or smaller image is used [#2534](https://github.com/kangax/fabric.js/pull/2534)
 - Improvement: simplified renderAll logic [#2545](https://github.com/kangax/fabric.js/pull/2545)
+- Improvement: Manage group transformation with skew rotate and scale [#2549](https://github.com/kangax/fabric.js/pull/2549)
 
 ### 1.5.0
