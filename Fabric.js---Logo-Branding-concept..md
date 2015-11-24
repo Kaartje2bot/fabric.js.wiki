@@ -13,3 +13,5 @@ Regards
 https://www.behance.net/gallery/31534295/Fabricjs-logo-design-concept-(in-progress)?
 ![](https://mir-s3-cdn-cf.behance.net/project_modules/hd/f5a12b31534295.5654d8b789d48.jpg)
 ![](https://mir-s3-cdn-cf.behance.net/project_modules/hd/1cfcc531534295.5654d8b78885e.jpg)
+
+If added this information in the wrong spot forgive me and change. study now, just principles gh.
