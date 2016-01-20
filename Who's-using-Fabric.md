@@ -3,7 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/apps
-* **https://www.techforcepro.com** - [Security System floor plan editor]
+* **https://www.techforcepro.com** - [Security System floor plan editor](https://www.techforcepro.com)
 * **https://www.ontwerpeencase.nl** -  [Personalize your own phone case or tablet cover with photo or logo!] (https://www.ontwerpeencase.nl)
 * **http://www.mycovercreator.com** - Design your [Facebook cover with Social Cover Creator!] (http://www.mycovercreator.com)
 * **https://www.polymi.com ** - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
