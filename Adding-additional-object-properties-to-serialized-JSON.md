@@ -16,37 +16,54 @@ Example of adding "lockMovementX", "lockMovementY", "lockRotation", etc.
      * @method toObject
      * @return {Object}
      */
-    toObject: function() {
-      
-      var object = {
-        type:         this.type,
-        left:         toFixed(this.left, this.NUM_FRACTION_DIGITS),
-        top:          toFixed(this.top, this.NUM_FRACTION_DIGITS),
-        width:        toFixed(this.width, this.NUM_FRACTION_DIGITS),
-        height:       toFixed(this.height, this.NUM_FRACTION_DIGITS),
-        fill:         this.fill,
-        overlayFill:  this.overlayFill,
-        stroke:       this.stroke,
-        strokeWidth:  this.strokeWidth,
-        scaleX:       toFixed(this.scaleX, this.NUM_FRACTION_DIGITS),
-        scaleY:       toFixed(this.scaleY, this.NUM_FRACTION_DIGITS),
-        angle:        toFixed(this.getAngle(), this.NUM_FalthRACTION_DIGITS),
-        flipX:        this.flipX,
-        flipY:        this.flipY,
-        opacity:      toFixed(this.opacity, this.NUM_FRACTION_DIGITS),
-        selectable:   this.selectable,
-	lockMovementX:this.lockMovementX,
-	lockMovementY:this.lockMovementY,
-	lockScalingX: this.lockScalingX,
-	lockScalingY: this.lockScalingY,
-	lockUniScaling: this.lockUniScaling,
-	lockRotation: this.lockRotation
-      };
+   toObject: function(propertiesToInclude) {
+      var NUM_FRACTION_DIGITS = fabric.Object.NUM_FRACTION_DIGITS,
+
+          object = {
+            type:                     this.type,
+            originX:                  this.originX,
+            originY:                  this.originY,
+            left:                     toFixed(this.left, NUM_FRACTION_DIGITS),
+            top:                      toFixed(this.top, NUM_FRACTION_DIGITS),
+            width:                    toFixed(this.width, NUM_FRACTION_DIGITS),
+            height:                   toFixed(this.height, NUM_FRACTION_DIGITS),
+            fill:                     (this.fill && this.fill.toObject) ? this.fill.toObject() : this.fill,
+            stroke:                   (this.stroke && this.stroke.toObject) ? this.stroke.toObject() : this.stroke,
+            strokeWidth:              toFixed(this.strokeWidth, NUM_FRACTION_DIGITS),
+            strokeDashArray:          this.strokeDashArray ? this.strokeDashArray.concat() : this.strokeDashArray,
+            strokeLineCap:            this.strokeLineCap,
+            strokeLineJoin:           this.strokeLineJoin,
+            strokeMiterLimit:         toFixed(this.strokeMiterLimit, NUM_FRACTION_DIGITS),
+            scaleX:                   toFixed(this.scaleX, NUM_FRACTION_DIGITS),
+            scaleY:                   toFixed(this.scaleY, NUM_FRACTION_DIGITS),
+            angle:                    toFixed(this.getAngle(), NUM_FRACTION_DIGITS),
+            flipX:                    this.flipX,
+            flipY:                    this.flipY,
+            opacity:                  toFixed(this.opacity, NUM_FRACTION_DIGITS),
+            shadow:                   (this.shadow && this.shadow.toObject) ? this.shadow.toObject() : this.shadow,
+            visible:                  this.visible,
+            clipTo:                   this.clipTo && String(this.clipTo),
+            backgroundColor:          this.backgroundColor,
+            fillRule:                 this.fillRule,
+            globalCompositeOperation: this.globalCompositeOperation,
+            transformMatrix:          this.transformMatrix ? this.transformMatrix.concat() : this.transformMatrix,
+            skewX:                    toFixed(this.skewX, NUM_FRACTION_DIGITS),
+            skewY:                    toFixed(this.skewY, NUM_FRACTION_DIGITS),
+	    selectable:   this.selectable,
+		lockMovementX:this.lockMovementX,
+		lockMovementY:this.lockMovementY,
+		lockScalingX: this.lockScalingX,
+		lockScalingY: this.lockScalingY,
+		lockUniScaling: this.lockUniScaling,
+		lockRotation: this.lockRotation
+          };
 ```
 ...
 ```js
-stateProperties:  ('top left width height scaleX scaleY flipX flipY ' +
-                      'theta angle opacity cornersize fill overlayFill stroke ' +
-                      'strokeWidth fillRule borderScaleFactor transformMatrix ' +
-                      'selectable lockMovementX lockMovementY lockScalingX lockScalingY lockUniScaling lockRotation').split(' ')
+ stateProperties:  (
+      'top left width height scaleX scaleY flipX flipY originX originY transformMatrix ' +
+      'stroke strokeWidth strokeDashArray strokeLineCap strokeLineJoin strokeMiterLimit ' +
+      'angle opacity fill fillRule globalCompositeOperation shadow clipTo visible backgroundColor ' +
+      'alignX alignY meetOrSlice skewX skewY selectable lockMovementX lockMovementY lockScalingX lockScalingY lockUniScaling lockRotation'
+    ).split(' '),
 ```
